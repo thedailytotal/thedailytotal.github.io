@@ -199,3 +199,40 @@ html{scroll-behavior:auto}
 .scan-result{opacity:1;transform:none}
 .card,.cta{transition:none}
 }
+
+/* Gradient-reveal photo bands */
+.photo-band{position:relative;border-radius:26px;overflow:hidden;min-height:360px;margin-top:16px;box-shadow:var(--shadow-lg);isolation:isolate}
+.photo-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 80%;transform:scale(1.14);transition:transform 1.8s ease}
+.photo-band.in img{transform:scale(1.02)}
+.photo-gradient{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,42,38,.94) 0%,rgba(14,42,38,.62) 38%,rgba(230,126,34,.22) 66%,rgba(243,246,239,0) 90%);transform:translateY(0);opacity:1;transition:transform 1.8s ease,opacity 1.8s ease}
+.photo-gradient.orange{background:linear-gradient(180deg,rgba(14,42,38,.94) 0%,rgba(122,58,16,.58) 40%,rgba(230,126,34,.24) 68%,rgba(243,246,239,0) 92%)}
+.photo-band.in .photo-gradient{transform:translateY(-13%);opacity:.86}
+.photo-copy{position:relative;z-index:2;padding:34px 30px;color:#fff;max-width:560px}
+.photo-copy h2{margin:0 0 8px;color:#fff;font-size:2rem;line-height:1.12}
+.photo-copy p{margin:0;color:rgba(255,255,255,.88);font-size:1.02rem;max-width:440px}
+@media(max-width:560px){.photo-band{min-height:330px}.photo-copy{padding:28px 24px}.photo-copy h2{font-size:1.65rem}}
+
+/* Apple Health sync card */
+.sync-card{background:linear-gradient(160deg,#12403a,var(--ink) 62%);border-radius:26px;box-shadow:var(--shadow-lg);padding:36px 30px;margin-top:44px;color:#fff;text-align:center}
+.sync-eyebrow{margin:0;color:#f6c177;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}
+.sync-card h2{margin:10px auto 8px;color:#fff;max-width:620px}
+.sync-sub{margin:0 auto;color:rgba(255,255,255,.78);max-width:560px}
+.sync-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:26px}
+@media(min-width:700px){.sync-grid{grid-template-columns:repeat(3,1fr)}}
+.sync-tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:20px 14px;display:flex;flex-direction:column;align-items:center;gap:3px;opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.sync-card.in .sync-tile{opacity:1;transform:none}
+.sync-card.in .sync-tile:nth-child(2){transition-delay:.08s}
+.sync-card.in .sync-tile:nth-child(3){transition-delay:.16s}
+.sync-card.in .sync-tile:nth-child(4){transition-delay:.24s}
+.sync-card.in .sync-tile:nth-child(5){transition-delay:.32s}
+.sync-card.in .sync-tile:nth-child(6){transition-delay:.4s}
+.sync-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;margin-bottom:9px;box-shadow:0 10px 22px rgba(0,0,0,.28)}
+.sync-icon svg{width:27px;height:27px}
+.sync-tile strong{font-size:.98rem}
+.sync-tile span:last-child{color:rgba(255,255,255,.68);font-size:.85rem;line-height:1.35}
+
+@media(prefers-reduced-motion:reduce){
+.photo-band img,.photo-gradient{transition:none;transform:none}
+.photo-band.in .photo-gradient{transform:none;opacity:.9}
+.sync-tile{opacity:1;transform:none;transition:none}
+}
