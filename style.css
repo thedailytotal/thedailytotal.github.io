@@ -295,3 +295,19 @@ nav .links a{white-space:nowrap}
 .section-bar h3::after{content:"";display:block;width:64px;height:6px;border-radius:3px;background:linear-gradient(90deg,#E4572E,#C9930A,#177E6E);margin-top:14px}
 .section-bar p{font-size:1.12rem;line-height:1.45;color:#5f6f63;max-width:560px}
 @media(max-width:640px){.section-bar{gap:14px;margin:36px 0 10px}.section-bar-icon{flex-basis:56px}.section-bar-icon svg{width:56px}.section-bar h3{font-size:1.95rem}.section-bar p{font-size:1.05rem}}
+
+/* No green gradient + menu fit */
+body{background:#F3F6EF}
+.hero{background:transparent}
+.photo-gradient{background:linear-gradient(180deg,rgba(255,248,238,.92) 0%,rgba(255,248,238,.55) 38%,rgba(230,126,34,.14) 66%,rgba(243,246,239,0) 90%)}
+.photo-gradient.orange{background:linear-gradient(180deg,rgba(255,248,238,.92) 0%,rgba(253,238,218,.55) 40%,rgba(230,126,34,.16) 68%,rgba(243,246,239,0) 92%)}
+.photo-combined-media .photo-gradient{background:linear-gradient(180deg,rgba(255,248,238,.94) 0%,rgba(255,248,238,.5) 42%,rgba(243,246,239,0) 78%,#fff 100%)}
+.photo-copy,.photo-copy h2,.photo-copy p{color:#0E2A26}
+.photo-copy p{color:#5f6f63}
+@media(max-width:640px){
+  .wrap{padding:16px 16px 52px}
+  nav{width:100%}
+  nav .links{width:100%;max-width:100%;justify-content:space-between;gap:4px}
+  nav .links a{font-size:.88rem;letter-spacing:-.01em}
+}
+@media(max-width:380px){nav .links a{font-size:.8rem}}
