@@ -267,3 +267,12 @@ nav .links a{white-space:nowrap}
 .brand-accent{color:#E67E22}
 .brand-tag{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7a8a7d;margin-top:4px}
 @media(max-width:640px){.brand-mark{width:52px;height:52px;flex-basis:52px;border-radius:15px}.brand-mark svg{width:40px;height:40px}.brand-name{font-size:1.4rem}}
+
+/* Logo/menu fit fix */
+.brand-mark svg{width:50px;height:50px}
+@media(max-width:640px){
+  nav .links{overflow:visible;justify-content:space-between;gap:8px}
+  nav .links a{font-size:.92rem}
+  .brand-tag{letter-spacing:.09em;font-size:.66rem;white-space:nowrap}
+}
+@media(max-width:380px){nav .links a{font-size:.84rem}}
