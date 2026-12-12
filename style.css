@@ -334,3 +334,5 @@ body{background:#F3F6EF}
 .doc p{font-size:1.06rem}
 @media(max-width:640px){nav .links a{font-size:.78rem}}
 @media(max-width:400px){nav .links a{font-size:.72rem}}
+
+.about-photo{width:56px;height:56px;border-width:3px}
