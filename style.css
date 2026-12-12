@@ -321,3 +321,6 @@ body{background:#F3F6EF}
 /* Photo description readability */
 .photo-copy p{color:#243b35;font-weight:600;background:rgba(255,248,238,.82);border-radius:14px;padding:10px 14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .photo-band .photo-gradient{background:linear-gradient(180deg,rgba(255,248,238,.96) 0%,rgba(255,248,238,.78) 46%,rgba(255,248,238,.18) 74%,rgba(243,246,239,0) 94%)}
+
+.positioning{font-size:1.45rem;font-weight:800;color:#0E2A26;line-height:1.35;letter-spacing:-.01em}
+@media(max-width:640px){.positioning{font-size:1.32rem}}
