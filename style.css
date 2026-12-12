@@ -244,3 +244,16 @@ html{scroll-behavior:auto}
 .section-bar h3{margin:0 0 4px;font-size:1.25rem;color:#0E2A26}
 .section-bar p{margin:0;color:#5f6f63}
 @media (max-width:560px){.section-bar{gap:14px;padding:14px 16px}.section-bar-icon{flex-basis:72px}.section-bar-icon svg{width:72px}.section-bar h3{font-size:1.1rem}}
+
+/* Mobile nav fix */
+nav{flex-wrap:wrap}
+nav .brand{white-space:nowrap}
+nav .links a{white-space:nowrap}
+@media(max-width:640px){
+  nav{gap:10px;padding:8px 0 12px}
+  nav img{width:38px;height:38px}
+  nav .brand{font-size:1.15rem}
+  nav .links{order:3;flex-basis:100%;margin-left:0;gap:22px;padding-top:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav .links::-webkit-scrollbar{display:none}
+  nav .links a{font-size:1rem;padding:4px 0}
+}
