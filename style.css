@@ -324,3 +324,13 @@ body{background:#F3F6EF}
 
 .positioning{font-size:1.45rem;font-weight:800;color:#0E2A26;line-height:1.35;letter-spacing:-.01em}
 @media(max-width:640px){.positioning{font-size:1.32rem}}
+
+/* About page */
+.about-hero{text-align:center;padding:36px 0 10px}
+.about-photo{width:168px;height:168px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow-lg);border:5px solid #fff}
+.about-hero h1{max-width:640px;margin:14px auto 12px}
+.about-lede{font-size:1.25rem;font-weight:600;color:#40534a;max-width:620px;margin:0 auto}
+.doc h2{margin-top:28px}
+.doc p{font-size:1.06rem}
+@media(max-width:640px){nav .links a{font-size:.78rem}}
+@media(max-width:400px){nav .links a{font-size:.72rem}}
