@@ -257,3 +257,13 @@ nav .links a{white-space:nowrap}
   nav .links::-webkit-scrollbar{display:none}
   nav .links a{font-size:1rem;padding:4px 0}
 }
+
+/* Elevated website logo lockup */
+.brand-lockup{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand-mark{width:58px;height:58px;flex:0 0 58px;border-radius:17px;background:linear-gradient(145deg,#ffffff 0%,#F3F6EF 55%,#fdeeda 100%);border:1px solid #e6ebdf;box-shadow:0 12px 28px rgba(14,42,38,.14),inset 0 1px 0 #fff;display:flex;align-items:center;justify-content:center}
+.brand-mark svg{width:44px;height:44px}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-weight:900;font-size:1.55rem;letter-spacing:-.03em;color:#0E2A26}
+.brand-accent{color:#E67E22}
+.brand-tag{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7a8a7d;margin-top:4px}
+@media(max-width:640px){.brand-mark{width:52px;height:52px;flex-basis:52px;border-radius:15px}.brand-mark svg{width:40px;height:40px}.brand-name{font-size:1.4rem}}
