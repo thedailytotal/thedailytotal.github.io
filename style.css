@@ -236,3 +236,11 @@ html{scroll-behavior:auto}
 .photo-band.in .photo-gradient{transform:none;opacity:.9}
 .sync-tile{opacity:1;transform:none;transition:none}
 }
+
+/* Section bars (illustrated, slim) */
+.section-bar{display:flex;align-items:center;gap:18px;background:#fff;border-radius:20px;padding:16px 22px;margin:34px 0 6px;box-shadow:0 10px 30px rgba(14,42,38,.08);text-align:left}
+.section-bar-icon{flex:0 0 92px}
+.section-bar-icon svg{width:92px;height:auto;display:block}
+.section-bar h3{margin:0 0 4px;font-size:1.25rem;color:#0E2A26}
+.section-bar p{margin:0;color:#5f6f63}
+@media (max-width:560px){.section-bar{gap:14px;padding:14px 16px}.section-bar-icon{flex-basis:72px}.section-bar-icon svg{width:72px}.section-bar h3{font-size:1.1rem}}
