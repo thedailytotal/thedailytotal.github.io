@@ -417,3 +417,6 @@ nav .links{gap:7px}
 html,body{overflow-x:hidden}
 .wrap{padding-left:24px;padding-right:24px;width:100%}
 img,video{max-width:100%}
+
+.wrap{max-width:min(960px,100%);padding-left:28px!important;padding-right:28px!important}
+section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
