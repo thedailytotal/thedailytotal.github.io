@@ -452,3 +452,8 @@ section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 .photo-band{margin-top:0!important;border-radius:0 0 28px 28px!important}
 
 .wrap{padding-left:20px!important;padding-right:20px!important}
+
+.scan-showcase>*{min-width:0!important;max-width:100%}
+.scan-chips{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;width:100%}
+.scan-chips span{white-space:normal!important;font-size:.8rem!important}
+.scan-copy h2{font-size:clamp(.95rem,4.3vw,2rem)!important}
