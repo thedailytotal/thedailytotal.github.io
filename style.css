@@ -425,3 +425,7 @@ section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 
 .trainer-divider{margin:10px 0 -34px!important}
 #trainers .section-bar{margin-top:0!important;padding-top:0!important}
+
+#macros .doc{border-radius:0!important;margin-bottom:0!important}
+.photo-band{border-radius:0 0 26px 26px!important;margin-top:-2px!important}
+.macro-combined{border-radius:28px 28px 0 0!important}
