@@ -420,3 +420,5 @@ img,video{max-width:100%}
 
 .wrap{max-width:min(960px,100%);padding-left:28px!important;padding-right:28px!important}
 section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
+
+.macro-combined h2{font-size:clamp(1.15rem,5.3vw,2rem)!important;white-space:nowrap!important}
