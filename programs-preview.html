@@ -45,7 +45,7 @@ body{overflow-x:hidden}
 .pv-modal{display:none;position:fixed;inset:0;background:rgba(14,42,38,.72);z-index:50;padding:16px}
 .pv-modal.open{display:block}
 .pv-modal-box{background:#fff;border-radius:22px;max-width:640px;margin:4vh auto;padding:18px;max-height:92vh;overflow:auto}
-.pv-modal-box iframe{width:100%;height:55vh;border:0;border-radius:14px;background:#F3F6EF}
+.pv-modal-box video{width:100%;max-height:62vh;border:0;border-radius:14px;background:#F3F6EF}
 .pv-close{width:100%;min-height:54px;border:2px solid #D8E0CF;border-radius:14px;background:#fff;font-weight:800;font-size:1rem;cursor:pointer;margin-top:12px}
 .pv-open{display:block;text-align:center;font-weight:800;color:#E67E22;padding:14px 0 2px;font-size:1.05rem}
 </style>
@@ -87,8 +87,7 @@ body{overflow-x:hidden}
 <div class="pv-modal" id="pvModal" role="dialog" aria-modal="true" aria-label="Exercise video example">
 <div class="pv-modal-box">
 <h3 id="pvModalTitle" style="margin:0 0 12px;color:#0E2A26"></h3>
-<iframe id="pvFrame" title="Exercise video example" loading="lazy" allowfullscreen></iframe>
-<a class="pv-open" id="pvOpen" href="#" target="_blank" rel="noopener">Open video example</a>
+<video id="pvVideo" autoplay loop muted playsinline controls></video>
 <button class="pv-close" type="button" onclick="closeVideo()">Close</button>
 </div>
 </div>
@@ -106,13 +105,15 @@ function pickDay(i){di=i;render();document.getElementById('pvWorkout').scrollInt
 function toggleSet(btn){btn.classList.toggle('done');btn.textContent=btn.classList.contains('done')?'✓ '+btn.dataset.label:btn.dataset.label;}
 function openVideo(name,url){
   document.getElementById('pvModalTitle').textContent=name;
-  document.getElementById('pvFrame').src=url;
-  document.getElementById('pvOpen').href=url;
+  const slug=url.split('/').pop().replace(/-gif$/,'');
+  const v=document.getElementById('pvVideo');
+  v.src='https://exercisegif.com/gifs/'+slug+'/'+slug+'-male.mp4';
+  v.play();
   document.getElementById('pvModal').classList.add('open');
 }
 function closeVideo(){
   document.getElementById('pvModal').classList.remove('open');
-  document.getElementById('pvFrame').src='';
+  const v=document.getElementById('pvVideo'); v.pause(); v.removeAttribute('src'); v.load();
 }
 document.getElementById('pvModal').addEventListener('click',function(e){if(e.target===this)closeVideo();});
 function render(){
