@@ -442,3 +442,7 @@ section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 #macros{background:#fff!important}
 .photo-band{background:#fff!important;border-radius:0!important}
 #macros .doc{background:#fff!important}
+
+.scan-showcase{padding:28px 20px!important}
+.scan-chips span{font-size:.82rem!important;padding:11px 4px!important}
+.scan-copy{max-width:100%}
