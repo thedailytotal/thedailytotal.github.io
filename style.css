@@ -367,3 +367,6 @@ body{background:#F3F6EF}
 .macro-combined-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .macro-combined-fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,246,234,.55) 0%,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 68%,#fff 100%)}
 @media(max-width:640px){.macro-combined-photo{height:250px}}
+
+#macros .macro-combined{margin-bottom:0;border-radius:28px 28px 0 0;box-shadow:none}
+#macros .doc{margin-top:0;border-radius:0 0 28px 28px}
