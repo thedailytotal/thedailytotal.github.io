@@ -457,3 +457,8 @@ section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 .scan-chips{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;width:100%}
 .scan-chips span{white-space:normal!important;font-size:.8rem!important}
 .scan-copy h2{font-size:clamp(.95rem,4.3vw,2rem)!important}
+
+.scan-showcase{width:100%;box-sizing:border-box;padding:28px 22px!important}
+.scan-copy{width:100%;box-sizing:border-box;overflow:hidden}
+.scan-copy h2{font-size:clamp(.9rem,4vw,2rem)!important;white-space:nowrap}
+.scan-copy p{font-size:1rem!important}
