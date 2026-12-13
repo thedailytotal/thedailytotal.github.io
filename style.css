@@ -372,3 +372,8 @@ body{background:#F3F6EF}
 #macros .doc{margin-top:0;border-radius:0 0 28px 28px}
 
 @media(max-width:640px){nav .links{font-size:.82rem;gap:10px;flex-wrap:wrap;justify-content:center}}
+
+.trainer-divider{display:flex;align-items:center;gap:16px;margin:34px 0 6px}
+.trainer-line{flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,#E67E22)}
+.trainer-line:last-child{background:linear-gradient(90deg,#E67E22,transparent)}
+.trainer-dumbbell{width:74px;height:38px}
