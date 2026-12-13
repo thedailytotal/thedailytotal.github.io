@@ -396,3 +396,6 @@ nav .links{gap:7px}
 .photo-band .photo-gradient{background:linear-gradient(180deg,#fff 0%,rgba(255,248,238,.88) 22%,rgba(255,248,238,.45) 52%,rgba(230,126,34,.12) 78%,rgba(243,246,239,0) 96%)}
 
 .photo-band .photo-gradient,.photo-band.in .photo-gradient{transform:none!important;opacity:1!important;background:linear-gradient(180deg,#fff 0%,#fff 12%,rgba(255,248,238,.92) 30%,rgba(255,248,238,.55) 52%,rgba(230,126,34,.15) 76%,rgba(243,246,239,0) 98%)!important}
+
+.scan-chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.scan-chips span{text-align:center;white-space:nowrap;font-size:.92rem;padding:12px 8px}
