@@ -434,3 +434,5 @@ section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 .scan-copy{min-width:0}
 .scan-copy p{overflow-wrap:break-word}
 @media(min-width:820px){.scan-showcase{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important}}
+
+.wrap{padding-left:32px!important;padding-right:32px!important}
