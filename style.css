@@ -344,3 +344,6 @@ body{background:#F3F6EF}
 .about-photo{width:96px;height:96px;border-width:4px}
 
 .about-photo{width:220px;height:220px;border-width:6px}
+
+.macro-photo{height:260px;border-radius:24px;background:linear-gradient(180deg,rgba(243,246,239,0) 35%,rgba(230,126,34,.38) 78%,rgba(14,42,38,.55)),url('food-band.jpg') center/cover no-repeat;margin:14px 0 18px;box-shadow:0 14px 34px rgba(14,42,38,.16)}
+@media(max-width:640px){.macro-photo{height:200px}}
