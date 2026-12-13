@@ -382,3 +382,6 @@ body{background:#F3F6EF}
 #macros .doc{border-radius:0;box-shadow:none;margin-bottom:0}
 .photo-band{margin-top:0;border-radius:0 0 26px 26px}
 .photo-band .photo-gradient{background:linear-gradient(180deg,#fff 0%,rgba(255,248,238,.88) 22%,rgba(255,248,238,.45) 52%,rgba(230,126,34,.12) 78%,rgba(243,246,239,0) 96%)}
+
+#macros .doc{border-radius:0 0 28px 28px}
+.photo-band{margin-top:16px;border-radius:26px}
