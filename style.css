@@ -399,3 +399,6 @@ nav .links{gap:7px}
 
 .scan-chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .scan-chips span{text-align:center;white-space:nowrap;font-size:.92rem;padding:12px 8px}
+
+.photo-combined-media .photo-copy p{background:none!important;backdrop-filter:none!important;padding:0!important;border-radius:0!important;max-width:none}
+.photo-combined-media .photo-copy{padding:30px 28px 150px}
