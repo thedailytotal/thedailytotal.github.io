@@ -370,3 +370,5 @@ body{background:#F3F6EF}
 
 #macros .macro-combined{margin-bottom:0;border-radius:28px 28px 0 0;box-shadow:none}
 #macros .doc{margin-top:0;border-radius:0 0 28px 28px}
+
+@media(max-width:640px){nav .links{font-size:.82rem;gap:10px;flex-wrap:wrap;justify-content:center}}
