@@ -402,3 +402,5 @@ nav .links{gap:7px}
 
 .photo-combined-media .photo-copy p{background:none!important;backdrop-filter:none!important;padding:0!important;border-radius:0!important;max-width:none}
 .photo-combined-media .photo-copy{padding:30px 28px 150px}
+
+.macro-combined h2{font-size:clamp(1.35rem,6.2vw,2rem);white-space:nowrap}
