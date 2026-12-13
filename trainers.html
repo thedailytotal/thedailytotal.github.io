@@ -37,9 +37,31 @@
 <div class="doc reveal" style="text-align:center">
 <h2>Special trainer pricing</h2>
 <p>Verified trainers get special pricing on The Daily Total, plus early access to trainer features as they ship. Verification is simple: tell us who you are, where you train, and your certification or gym.</p>
-<p><a class="cta" href="mailto:thedailytotal.com@gmail.com?subject=Trainer%20verification%20and%20special%20pricing">GET VERIFIED FOR TRAINER PRICING</a></p>
+<p><a class="cta" href="#trainer-form">GET VERIFIED FOR TRAINER PRICING</a></p>
 <p class="fineprint">Trainer pricing details are shared after verification. Standard pricing is $9.99/month or $79.99/year after a 7-day free trial.</p>
 </div>
+
+
+<div class="doc reveal" id="trainer-form">
+<h2>Trainer verification form</h2>
+<p>Fill this out and tap send. It opens your email with everything filled in, ready to go to The Daily Total.</p>
+<label>Your name<br><input id="tf-name" type="text" autocomplete="name" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
+<label>Email<br><input id="tf-email" type="email" autocomplete="email" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
+<label>Gym or studio, and city<br><input id="tf-gym" type="text" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
+<label>Certification, if any<br><input id="tf-cert" type="text" placeholder="NASM, ACE, ISSA, other, none yet" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
+<label>How many clients do you train?<br><input id="tf-clients" type="text" inputmode="numeric" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
+<label>How do you train?<br><select id="tf-mode" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem;background:#fff"><option>In person</option><option>Online</option><option>Both</option></select></label>
+<label>What do you use now to program workouts?<br><input id="tf-now" type="text" placeholder="App, spreadsheet, paper, texts" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
+<label>What would make The Daily Total a yes for you?<br><textarea id="tf-yes" rows="4" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></textarea></label>
+<p style="text-align:center"><button class="cta" type="button" onclick="sendTrainerForm()" style="border:0;cursor:pointer">SEND FOR VERIFICATION</button></p>
+</div>
+<script>
+function sendTrainerForm(){
+  const v=id=>document.getElementById(id).value.trim();
+  const body=['Name: '+v('tf-name'),'Email: '+v('tf-email'),'Gym/studio and city: '+v('tf-gym'),'Certification: '+v('tf-cert'),'Clients: '+v('tf-clients'),'Training mode: '+v('tf-mode'),'Programs workouts now with: '+v('tf-now'),'What would make it a yes: '+v('tf-yes')].join('\n');
+  location.href='mailto:thedailytotal.com@gmail.com?subject='+encodeURIComponent('Trainer verification: '+v('tf-name'))+'&body='+encodeURIComponent(body);
+}
+</script>
 
 <footer>
 <p><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="community.html">Community Guidelines</a> &middot; <a href="partnerships.html">Partnerships</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="support.html">Support</a></p>
