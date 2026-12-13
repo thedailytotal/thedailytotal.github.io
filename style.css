@@ -412,3 +412,8 @@ nav .links{gap:7px}
 .trainer-divider{margin:18px 0 0}
 #trainers{margin-top:0;padding-top:0}
 #trainers .section-bar{margin-top:6px}
+
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+.wrap{padding-left:24px;padding-right:24px;width:100%}
+img,video{max-width:100%}
