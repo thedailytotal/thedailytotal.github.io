@@ -389,3 +389,8 @@ body{background:#F3F6EF}
 nav .links a{background:#E67E22;color:#fff!important;padding:7px 11px;border-radius:999px;font-weight:750;line-height:1;box-shadow:0 4px 12px rgba(230,126,34,.28)}
 nav .links{gap:7px}
 @media(max-width:640px){nav .links a{padding:6px 8px;font-size:.78rem}nav .links{gap:5px}}
+
+#macros{margin-bottom:0}
+#macros .doc{border-radius:0;box-shadow:none;margin-bottom:0}
+.photo-band{margin-top:0;border-radius:0 0 26px 26px}
+.photo-band .photo-gradient{background:linear-gradient(180deg,#fff 0%,rgba(255,248,238,.88) 22%,rgba(255,248,238,.45) 52%,rgba(230,126,34,.12) 78%,rgba(243,246,239,0) 96%)}
