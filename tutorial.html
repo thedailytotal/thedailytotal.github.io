@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Use the App: The Daily Total</title>
+<meta name="description" content="A narrated step by step tutorial for The Daily Total macro and exercise tracker.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=11">
+</head>
+<body>
+<div class="wrap">
+<nav>
+<a class="brand-lockup" href="index.html" aria-label="The Daily Total home">
+<span class="brand-mark"><img src="icon.png" alt="The Daily Total logo"></span>
+<span class="brand-text"><span class="brand-name">the<span class="brand-accent">daily</span>total</span><span class="brand-tag">Macros &middot; Workouts &middot; One total</span></span>
+</a>
+<div class="links"><a href="index.html#how">How it works</a><a href="index.html#scan">Scan</a><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="index.html#trainers">Trainers</a><a href="about.html">About</a><a href="support.html">Support</a></div>
+</nav>
+
+<section class="about-hero reveal">
+<span class="badge">Narrated tutorial</span>
+<h1>How to use the app</h1>
+<p class="about-lede">Press play and follow along, or read the steps below. About three and a half minutes, start to finish.</p>
+<div class="doc" style="text-align:center">
+<p><strong>Listen to the tutorial</strong></p>
+<audio controls preload="metadata" src="tutorial.mp3" style="width:100%;max-width:560px">Your browser does not support audio playback. The full transcript is below.</audio>
+<p class="fineprint">Full transcript below, same words as the narration.</p>
+</div>
+</section>
+
+<div class="doc reveal">
+<h2>First, what is a macro?</h2>
+<p>Macro is short for macronutrients; protein, carbohydrates, fat. And together they are the three nutrients your body needs in large amounts, and together they make up the calories in your food. Protein builds and repairs muscle. Carbohydrates are fuel. Fat supports hormones and brain health.</p>
+</div>
+
+<div class="grid reveal">
+<div class="card step"><span class="step-num">1</span><h3>Set your name and targets</h3><p>Enter your name one time, and the app greets you each day with a good word. Then set your daily protein, carbohydrate, and fat targets. The protein still to go headline keeps the most important number right up front.</p></div>
+<div class="card step"><span class="step-num">2</span><h3>Log your food</h3><p>Tap Food at the top. Type a food or restaurant name in the big search box and tap Search, or scan the barcode on the package. Restaurant menus are built in. Repeat foods come back with servings: 1, 1.5, 2, 3, or custom. Check the preview and log it.</p></div>
+<div class="card step"><span class="step-num">3</span><h3>Close out your day</h3><p>Need to close out the macros for your day, or don't know what to eat to fill those macro needs? Close-out search ranks foods by the macros you still need and by the meal you are planning. Need protein and fat at dinner? You get foods with protein and fat, not a random apple.</p></div>
+<div class="card step"><span class="step-num">4</span><h3>Build your workout</h3><p>Tap Workouts. You build your daily workout from the exercises you choose, organized by lift type. Add weight, sets, and reps, check off every set, and the automatic 60 second rest timer starts. Tap +30 seconds if you need more time.</p></div>
+<div class="card step"><span class="step-num">5</span><h3>Water, one tap away</h3><p>The floating droplet button stays on screen while you scroll, on every tab. Tap to add 8 ounces. Press and hold for other amounts or undo. Drag it anywhere and it remembers its spot.</p></div>
+<div class="card step"><span class="step-num">6</span><h3>Steps, sleep, and the scale</h3><p>With your permission, Apple Health syncs steps, resting heart rate, VO2 max, and sleep. Smart scale weigh-ins flow in through Apple Health too, and your latest weight keeps calorie estimates honest.</p></div>
+<div class="card step"><span class="step-num">7</span><h3>Progress</h3><p>Log weight and measurements, add progress photos and videos, and watch the trend. Photos stay on your device unless you choose to share them.</p></div>
+<div class="card step"><span class="step-num">8</span><h3>Trainers</h3><p>Tap Trainers at the top. Build a client workout with exercises, sets, reps, and coaching notes. Save templates, send by share sheet or code, and your client imports it ready to train. No client account needed.</p></div>
+<div class="card step"><span class="step-num">9</span><h3>Rest on purpose</h3><p>Mark a rest day with one tap. Rest is part of the program, not a missed day. Sleep tracking sits at the top of Progress, because recovery is where the work pays off.</p></div>
+</div>
+
+<div class="doc reveal" style="text-align:center">
+<h2>That is the whole daily job</h2>
+<p>Log food, log your workout, see one daily total.</p>
+<p><a class="cta" href="mailto:thedailytotal.com@gmail.com?subject=Beta%20tester%20request">JOIN THE IPHONE BETA</a></p>
+</div>
+
+<footer>
+<p><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="community.html">Community Guidelines</a> &middot; <a href="partnerships.html">Partnerships</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="support.html">Support</a></p>
+<p>The Daily Total. A macro and exercise tracker simple enough for beginners, powerful enough for advanced lifters.</p>
+</footer>
+</div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
