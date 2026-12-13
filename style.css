@@ -462,3 +462,8 @@ section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 .scan-copy{width:100%;box-sizing:border-box;overflow:hidden}
 .scan-copy h2{font-size:clamp(.9rem,4vw,2rem)!important;white-space:nowrap}
 .scan-copy p{font-size:1rem!important}
+
+.grid{grid-template-columns:minmax(0,1fr)!important;width:100%}
+.card{min-width:0;max-width:100%}
+.section-bar{max-width:100%;overflow:hidden}
+@media(min-width:700px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
