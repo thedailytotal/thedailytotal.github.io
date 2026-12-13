@@ -422,3 +422,6 @@ img,video{max-width:100%}
 section,.card,.doc,.grid,.photo-combined,.photo-band,.sync-card{max-width:100%}
 
 .macro-combined h2{font-size:clamp(1.15rem,5.3vw,2rem)!important;white-space:nowrap!important}
+
+.trainer-divider{margin:10px 0 -34px!important}
+#trainers .section-bar{margin-top:0!important;padding-top:0!important}
