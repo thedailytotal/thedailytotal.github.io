@@ -408,3 +408,7 @@ nav .links{gap:7px}
 #macros .doc,.photo-band,.macro-combined{box-shadow:none!important;border:0!important}
 #macros{box-shadow:0 18px 44px rgba(14,42,38,.10);border-radius:28px;overflow:hidden;background:#fff}
 .photo-band{box-shadow:none!important}
+
+.trainer-divider{margin:18px 0 0}
+#trainers{margin-top:0;padding-top:0}
+#trainers .section-bar{margin-top:6px}
