@@ -617,3 +617,9 @@ footer a:hover{color:var(--gold-soft);text-decoration:underline}
 .bundle-link:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .bundle-link .program-card-more{display:inline;margin-top:0;white-space:nowrap}
 .program-anchor{scroll-margin-top:110px}
+
+/* Workouts & Recovery: photo with one plain statement at the bottom (TJ, Dec 14) */
+.workouts-band{margin-top:0}
+.workouts-band .photo-band{min-height:300px}
+.workouts-statement{margin:18px 4px 0;text-align:center;font-size:1.12rem;font-weight:700;color:var(--slate-dark)}
+@media(max-width:560px){.workouts-band .photo-band{min-height:240px}.workouts-statement{font-size:1.02rem}}
