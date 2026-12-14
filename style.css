@@ -637,7 +637,10 @@ nav .links a:focus-visible{outline:3px solid var(--gold-soft);outline-offset:2px
 @media(max-width:640px){nav{padding-top:18px;padding-bottom:16px}}
 /* Watch + hero: slate-blue tint instead of stark cream */
 .watch-section{margin-top:26px!important}
-.watch-section .doc{background:linear-gradient(165deg,#E4EAF0,#F1EAD9);border-color:#CBD6DF}
-.watch-section .doc p strong{color:var(--slate-dark)}
+.watch-section .doc{background:linear-gradient(165deg,var(--slate),var(--slate-dark));border-color:var(--slate-deep);color:#FFF8EA}
+.watch-section .doc p{color:#FFF8EA}
+.watch-section .doc p strong{color:#FFF8EA}
+.watch-section .doc a{color:var(--gold-soft)}
+.watch-section video{background:var(--slate-dark)!important}
 .hero{background:linear-gradient(165deg,#E4EAF0,#F6F0DF);border:1px solid #CBD6DF;border-radius:32px;padding-left:34px;padding-right:34px;margin-top:26px;box-shadow:var(--shadow)}
 @media(max-width:640px){.hero{padding-left:20px;padding-right:20px;border-radius:26px}}
