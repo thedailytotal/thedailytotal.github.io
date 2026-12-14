@@ -618,11 +618,12 @@ footer a:hover{color:var(--gold-soft);text-decoration:underline}
 .bundle-link .program-card-more{display:inline;margin-top:0;white-space:nowrap}
 .program-anchor{scroll-margin-top:110px}
 
-/* Workouts & Recovery: photo with one plain statement at the bottom (TJ, Dec 14) */
+/* Workouts & Recovery: gradient over photo, statement in cream at photo bottom (TJ, Dec 14) */
 .workouts-band{margin-top:0}
 .workouts-band .photo-band{min-height:300px}
-.workouts-statement{margin:18px 4px 0;text-align:center;font-size:1.12rem;font-weight:700;color:var(--slate-dark)}
-@media(max-width:560px){.workouts-band .photo-band{min-height:240px}.workouts-statement{font-size:1.02rem}}
+.workouts-gradient{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(53,74,92,.92) 0%,rgba(53,74,92,.68) 28%,rgba(53,74,92,.28) 55%,rgba(53,74,92,0) 78%)}
+.workouts-statement{position:absolute;left:0;right:0;bottom:0;z-index:2;margin:0;padding:22px 28px;text-align:center;font-size:1.18rem;font-weight:700;color:#FFF8EA;text-shadow:0 1px 10px rgba(20,32,42,.45)}
+@media(max-width:560px){.workouts-band .photo-band{min-height:240px}.workouts-statement{font-size:1.05rem;padding:18px 20px}}
 
 /* Header band: slate-blue, cream text (TJ Dec 14, top was too stark cream) */
 nav{width:100vw;margin:-26px calc(50% - 50vw) 0;padding:22px max(24px,calc(50vw - 486px)) 20px;background:linear-gradient(170deg,var(--slate),var(--slate-dark));border-bottom:4px solid var(--gold);box-shadow:0 14px 34px rgba(53,74,92,.28)}
