@@ -38,16 +38,10 @@ button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:
 .dot{width:38px;height:6px;border:0;border-radius:99px;background:rgba(255,248,234,.35);padding:0;transition:background .3s,width .3s}
 .dot.active{background:#E67E22;width:58px}
 .slide-tag{position:absolute;z-index:2;right:22px;top:22px;background:#FFF8EA;color:#050505;font-weight:1000;text-transform:uppercase;letter-spacing:.06em;padding:10px 16px;border-radius:999px;transform:rotate(2deg);font-size:.82rem}
-/* COMING SOON RIBBON + MEDAL */
+/* COMING SOON RIBBON */
 .coming-ribbon{position:absolute;z-index:5;left:-12%;right:-12%;top:16%;pointer-events:none;transform:rotate(-7deg);background:linear-gradient(90deg,#C65A00,#E67E22 22%,#FF9A3D 50%,#E67E22 78%,#C65A00);border-top:4px solid #FFF8EA;border-bottom:4px solid #FFF8EA;box-shadow:0 22px 50px rgba(0,0,0,.62),inset 0 2px 0 rgba(255,255,255,.35),inset 0 -3px 0 rgba(0,0,0,.22);padding:clamp(14px,2.4vw,24px) 0;text-align:center}
 .coming-ribbon span{display:block;color:#FFF8EA;font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;font-weight:1000;letter-spacing:.12em;text-transform:uppercase;text-shadow:3px 3px 0 rgba(5,5,5,.45),0 8px 24px rgba(0,0,0,.35)}
-.coming-medal{position:absolute;z-index:6;right:clamp(18px,5vw,64px);top:calc(16% + clamp(74px,11vw,132px));width:clamp(112px,15vw,168px);aspect-ratio:1;pointer-events:none;transform:rotate(8deg);border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 32% 28%,#FFE7A8 0,#F4B942 34%,#C98A04 68%,#8A5A00 100%);border:6px solid #FFF8EA;box-shadow:0 24px 54px rgba(0,0,0,.68),inset 0 0 0 5px rgba(138,90,0,.55),inset 0 10px 24px rgba(255,255,255,.45)}
-.coming-medal:before,.coming-medal:after{content:"";position:absolute;bottom:82%;width:34px;height:92px;background:repeating-linear-gradient(180deg,#E67E22 0 16px,#FFF8EA 16px 24px,#C98A04 24px 40px);border:3px solid #FFF8EA;box-shadow:0 14px 28px rgba(0,0,0,.45);z-index:-1}
-.coming-medal:before{left:24%;transform:rotate(22deg);transform-origin:bottom center}
-.coming-medal:after{right:24%;transform:rotate(-22deg);transform-origin:bottom center}
-.coming-medal strong{display:block;color:#231400;font-size:clamp(1.05rem,2.4vw,1.55rem);line-height:.95;font-weight:1000;letter-spacing:.05em;text-transform:uppercase;padding:0 16px}
-.coming-medal small{display:block;margin-top:7px;color:#5C3A00;font-size:.68rem;font-weight:1000;letter-spacing:.16em;text-transform:uppercase}
-@media(max-width:700px){.coming-ribbon{top:12%;left:-18%;right:-18%}.coming-medal{top:calc(12% + 86px);right:16px}}
+@media(max-width:700px){.coming-ribbon{top:12%;left:-18%;right:-18%}}
 /* MARQUEE */
 .marquee{position:relative;overflow:hidden;margin:34px -8px 0;padding:15px 0;background:linear-gradient(90deg,#E67E22,#C98A04,#E67E22);border-top:3px solid #FFF8EA;border-bottom:3px solid #FFF8EA;color:#050505;transform:rotate(-1deg) scale(1.02);box-shadow:0 14px 34px rgba(0,0,0,.45)}
 .marquee-track{display:flex;width:max-content;animation:scroll 24s linear infinite;will-change:transform}
@@ -159,7 +153,6 @@ footer{background:#050505!important;border-top:2px solid #E67E22!important;color
 <div class="dots" role="tablist" aria-label="Choose slide"></div>
 </div>
 <div class="coming-ribbon" role="img" aria-label="Coming soon"><span>Coming Soon</span></div>
-<div class="coming-medal" aria-hidden="true"><div><strong>Coming<br>Soon</strong><small>The Drop</small></div></div>
 </section>
 
 <div class="marquee" role="img" aria-label="Macros, Workouts, One Total. Wear The Total."><div class="marquee-track" aria-hidden="true"><div class="marquee-group"><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span></div><div class="marquee-group"><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span></div></div></div>
