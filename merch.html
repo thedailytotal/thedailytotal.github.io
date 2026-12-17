@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merch: The Daily Total</title>
+<meta name="description" content="The Daily Total apparel collection. White V-neck tee, white tank, and zip-up hoodie. Macros, workouts, one total. Store opening soon.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=46">
+<style>
+*{box-sizing:border-box}html{background:#050505;scroll-behavior:smooth}body{background:#050505!important;color:#FFF8EA!important;overflow-x:hidden;padding-bottom:0}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(circle at 12% 8%,rgba(230,126,34,.30),transparent 30%),radial-gradient(circle at 92% 32%,rgba(201,138,4,.24),transparent 32%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,auto,54px 54px,54px 54px}
+.wrap{max-width:1220px!important;position:relative;z-index:1}
+nav{background:rgba(5,5,5,.92)!important;border-bottom:2px solid #E67E22!important;box-shadow:0 18px 50px rgba(0,0,0,.7)!important;backdrop-filter:blur(10px)}
+.brand-name,.brand-tag{color:#FFF8EA!important}.brand-accent{color:#E67E22!important}nav .links a{color:#FFF8EA!important;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem}nav .links a:hover,nav .links a[aria-current]{background:#E67E22!important;color:#050505!important}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #C98A04;outline-offset:3px}
+/* HERO CAROUSEL */
+.hero{position:relative;margin-top:26px;border:2px solid #E67E22;border-radius:36px;overflow:hidden;background:#0b0b0b;box-shadow:12px 12px 0 #C98A04,0 30px 80px rgba(0,0,0,.75)}
+.carousel{position:relative;height:min(78vh,720px);min-height:520px}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s ease,visibility .7s}
+.slide.active{opacity:1;visibility:visible;z-index:1}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;transform:scale(1.06);transition:transform 6s ease}
+.slide.active img{transform:scale(1)}
+.slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.55) 42%,transparent 72%),linear-gradient(0deg,rgba(5,5,5,.72),transparent 45%)}
+.slide-copy{position:absolute;z-index:2;left:clamp(22px,5vw,58px);bottom:clamp(74px,10vh,104px);max-width:640px}
+.kicker{display:inline-block;background:#E67E22;color:#050505;font-weight:1000;letter-spacing:.18em;text-transform:uppercase;padding:9px 16px;transform:rotate(-2deg);font-size:.78rem}
+.slide-copy h1,.slide-copy h2{margin:20px 0 12px;color:#FFF8EA!important;font-size:clamp(3.4rem,9vw,7.4rem);line-height:.86;letter-spacing:-.065em;text-transform:uppercase;font-weight:1000;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.slide-copy h1 em,.slide-copy h2 em{font-style:normal;color:#E67E22}
+.slide-copy p{color:#F1E9D8;font-size:clamp(1.02rem,2.2vw,1.32rem);font-weight:750;max-width:520px;margin:0 0 22px}
+.hero-cta{display:inline-flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;border:2px solid #FFF8EA;background:#FFF8EA;color:#050505!important;border-radius:999px;padding:13px 24px;font-weight:1000;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg);background:#E67E22;border-color:#E67E22}
+.btn.ghost{background:transparent;color:#FFF8EA!important}.btn.ghost:hover{background:#FFF8EA;color:#050505!important}
+.car-btn{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,248,234,.85);background:rgba(5,5,5,.55);color:#FFF8EA;font-size:1.5rem;font-weight:1000;backdrop-filter:blur(6px);transition:background .2s,transform .2s}
+.car-btn:hover{background:#E67E22;color:#050505;transform:translateY(-50%) scale(1.08)}
+.car-prev{left:18px}.car-next{right:18px}
+.dots{position:absolute;z-index:3;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:10px}
+.dot{width:38px;height:6px;border:0;border-radius:99px;background:rgba(255,248,234,.35);padding:0;transition:background .3s,width .3s}
+.dot.active{background:#E67E22;width:58px}
+.slide-tag{position:absolute;z-index:2;right:22px;top:22px;background:#FFF8EA;color:#050505;font-weight:1000;text-transform:uppercase;letter-spacing:.06em;padding:10px 16px;border-radius:999px;transform:rotate(2deg);font-size:.82rem}
+/* COMING SOON RIBBON + MEDAL */
+.coming-ribbon{position:absolute;z-index:5;left:-12%;right:-12%;top:16%;pointer-events:none;transform:rotate(-7deg);background:linear-gradient(90deg,#C65A00,#E67E22 22%,#FF9A3D 50%,#E67E22 78%,#C65A00);border-top:4px solid #FFF8EA;border-bottom:4px solid #FFF8EA;box-shadow:0 22px 50px rgba(0,0,0,.62),inset 0 2px 0 rgba(255,255,255,.35),inset 0 -3px 0 rgba(0,0,0,.22);padding:clamp(14px,2.4vw,24px) 0;text-align:center}
+.coming-ribbon span{display:block;color:#FFF8EA;font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;font-weight:1000;letter-spacing:.12em;text-transform:uppercase;text-shadow:3px 3px 0 rgba(5,5,5,.45),0 8px 24px rgba(0,0,0,.35)}
+.coming-medal{position:absolute;z-index:6;right:clamp(18px,5vw,64px);top:calc(16% + clamp(74px,11vw,132px));width:clamp(112px,15vw,168px);aspect-ratio:1;pointer-events:none;transform:rotate(8deg);border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 32% 28%,#FFE7A8 0,#F4B942 34%,#C98A04 68%,#8A5A00 100%);border:6px solid #FFF8EA;box-shadow:0 24px 54px rgba(0,0,0,.68),inset 0 0 0 5px rgba(138,90,0,.55),inset 0 10px 24px rgba(255,255,255,.45)}
+.coming-medal:before,.coming-medal:after{content:"";position:absolute;bottom:82%;width:34px;height:92px;background:repeating-linear-gradient(180deg,#E67E22 0 16px,#FFF8EA 16px 24px,#C98A04 24px 40px);border:3px solid #FFF8EA;box-shadow:0 14px 28px rgba(0,0,0,.45);z-index:-1}
+.coming-medal:before{left:24%;transform:rotate(22deg);transform-origin:bottom center}
+.coming-medal:after{right:24%;transform:rotate(-22deg);transform-origin:bottom center}
+.coming-medal strong{display:block;color:#231400;font-size:clamp(1.05rem,2.4vw,1.55rem);line-height:.95;font-weight:1000;letter-spacing:.05em;text-transform:uppercase;padding:0 16px}
+.coming-medal small{display:block;margin-top:7px;color:#5C3A00;font-size:.68rem;font-weight:1000;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:700px){.coming-ribbon{top:12%;left:-18%;right:-18%}.coming-medal{top:calc(12% + 86px);right:16px}}
+/* MARQUEE */
+.marquee{position:relative;overflow:hidden;margin:34px -8px 0;padding:15px 0;background:linear-gradient(90deg,#E67E22,#C98A04,#E67E22);border-top:3px solid #FFF8EA;border-bottom:3px solid #FFF8EA;color:#050505;transform:rotate(-1deg) scale(1.02);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.marquee-track{display:flex;width:max-content;animation:scroll 24s linear infinite;will-change:transform}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-group{display:flex;flex:none;align-items:center;gap:28px;padding-right:28px;font-size:clamp(1.1rem,2.6vw,1.7rem);font-weight:1000;line-height:1;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.marquee-group span:nth-child(even){color:#FFF8EA;text-shadow:2px 2px 0 rgba(5,5,5,.28)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* SHOP HEAD + PILLS */
+.shop-head{margin-top:64px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
+.shop-head h2{margin:0;color:#FFF8EA!important;font-size:clamp(2.6rem,6.5vw,5rem);line-height:.9;letter-spacing:-.05em;text-transform:uppercase;font-weight:1000}
+.shop-head h2 em{font-style:normal;color:#E67E22}
+.shop-head p{color:#C9D4DD;font-weight:700;max-width:420px;margin:0}
+.pills{position:sticky;top:12px;z-index:20;display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 8px;padding:12px;background:rgba(10,10,10,.86);border:2px solid #2b2b2b;border-radius:999px;backdrop-filter:blur(12px);box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.pill{border:2px solid #FFF8EA;background:transparent;color:#FFF8EA;border-radius:999px;padding:11px 22px;font-weight:1000;text-transform:uppercase;letter-spacing:.05em;transition:all .2s}
+.pill:hover{transform:translateY(-2px);border-color:#E67E22;color:#E67E22}
+.pill.active{background:#E67E22;border-color:#E67E22;color:#050505}
+.count{margin-left:auto;align-self:center;color:#C98A04;font-weight:1000;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem;padding-right:10px}
+/* CARDS */
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:30px}
+@media(min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:#101010;border:2px solid #2b2b2b;border-radius:30px;overflow:hidden;box-shadow:9px 9px 0 rgba(230,126,34,.9);transition:transform .35s ease,opacity .35s ease,box-shadow .35s}
+.card:nth-child(2){box-shadow:9px 9px 0 rgba(201,138,4,.95)}
+.card:hover{transform:translateY(-8px)}
+.card.hide{display:none}
+.card-media{position:relative;aspect-ratio:4/4.6;overflow:hidden;background:#1a1a1a;cursor:pointer}
+.card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block;transition:opacity .45s ease,transform .6s ease}
+.card-media .back{opacity:0}
+.card:hover .card-media .back,.card:focus-within .card-media .back{opacity:1}
+.card:hover .card-media img{transform:scale(1.045)}
+.chip{position:absolute;z-index:2;left:16px;top:16px;background:#E67E22;color:#050505;font-weight:1000;text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;padding:8px 13px;border-radius:999px;transform:rotate(-2deg)}
+.hover-hint{position:absolute;z-index:2;right:16px;bottom:16px;background:rgba(5,5,5,.72);color:#FFF8EA;font-weight:900;text-transform:uppercase;letter-spacing:.05em;font-size:.72rem;padding:8px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.quick{position:absolute;z-index:3;left:16px;right:16px;bottom:16px;border:0;border-radius:999px;background:#FFF8EA;color:#050505;padding:15px;font-weight:1000;text-transform:uppercase;letter-spacing:.06em;opacity:0;transform:translateY(14px);transition:all .3s ease}
+.card:hover .quick,.card:focus-within .quick{opacity:1;transform:none}
+.quick:hover{background:#E67E22}
+@media(hover:none){.quick{opacity:1;transform:none;left:auto;right:16px;bottom:52px;padding:11px 16px}.hover-hint{display:none}}
+.card-body{padding:24px}
+.card-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.card h3{margin:0;color:#FFF8EA!important;font-size:1.75rem;line-height:.95;letter-spacing:-.03em;text-transform:uppercase;font-weight:1000}
+.price{color:#E67E22;font-size:2rem;font-weight:1000;line-height:1;white-space:nowrap}
+.price small{display:block;margin-top:5px;color:#C9D4DD;font-size:.68rem;text-align:right;text-transform:uppercase;letter-spacing:.08em}
+.card p{color:#D8DEE5;margin:14px 0 0}
+.sizes{color:#C98A04!important;font-weight:1000;text-transform:uppercase;letter-spacing:.04em;font-size:.88rem}
+.swatches{display:flex;gap:9px;margin-top:18px;align-items:center}
+.swatch{width:34px;height:34px;border-radius:50%;border:3px solid #444;padding:0;transition:transform .2s,border-color .2s}
+.swatch:hover{transform:scale(1.14)}.swatch.active{border-color:#E67E22;transform:scale(1.12)}
+.swatch-label{color:#C9D4DD;font-weight:900;text-transform:uppercase;font-size:.78rem;letter-spacing:.06em}
+.coming{display:inline-block;margin-top:20px;background:#FFF8EA;color:#050505;border-radius:999px;padding:11px 18px;font-weight:1000;text-transform:uppercase;letter-spacing:.06em;transform:rotate(-1deg);font-size:.85rem}
+/* STORY */
+.story{margin-top:60px;padding:56px 34px;text-align:center;background:linear-gradient(135deg,#E67E22,#C98A04);border-radius:36px;color:#050505;box-shadow:12px 12px 0 #FFF8EA;transform:rotate(-.4deg)}
+.story h2{margin:0 0 14px;color:#050505!important;font-size:clamp(2.6rem,7vw,5.5rem);line-height:.9;letter-spacing:-.05em;text-transform:uppercase;font-weight:1000}
+.story p{max-width:760px;margin:auto;color:#211305;font-size:1.12rem;font-weight:750}
+.story .btn{margin-top:24px;background:#050505;color:#FFF8EA!important;border-color:#050505}
+.fineprint{color:#AEB8C2!important;max-width:800px;margin:34px auto 110px;text-align:center}
+/* MODAL */
+.modal-back{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}
+.modal-back.open{display:flex}
+.modal{background:#101010;border:2px solid #E67E22;border-radius:32px;max-width:920px;width:100%;max-height:92vh;overflow:auto;display:grid;box-shadow:12px 12px 0 #C98A04;animation:pop .35s ease}
+@media(min-width:760px){.modal{grid-template-columns:1fr 1fr}}
+@keyframes pop{from{opacity:0;transform:translateY(26px) scale(.97)}to{opacity:1;transform:none}}
+.modal-media{position:relative;min-height:380px;background:#1a1a1a}
+.modal-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 16%}
+.modal-view{position:absolute;z-index:2;left:16px;bottom:16px;display:flex;gap:8px}
+.modal-view button{border:2px solid #FFF8EA;background:rgba(5,5,5,.65);color:#FFF8EA;border-radius:999px;padding:9px 15px;font-weight:1000;text-transform:uppercase;font-size:.78rem}
+.modal-view button.active{background:#E67E22;color:#050505;border-color:#E67E22}
+.modal-body{padding:32px;position:relative}
+.modal-close{position:absolute;right:18px;top:18px;width:44px;height:44px;border-radius:50%;border:2px solid #FFF8EA;background:transparent;color:#FFF8EA;font-size:1.25rem;font-weight:1000}
+.modal-close:hover{background:#E67E22;color:#050505;border-color:#E67E22}
+.modal h3{margin:8px 44px 10px 0;color:#FFF8EA!important;font-size:2.5rem;line-height:.92;text-transform:uppercase;font-weight:1000;letter-spacing:-.04em}
+.modal .m-price{color:#E67E22;font-size:2.2rem;font-weight:1000}
+.modal .m-price small{color:#C9D4DD;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
+.modal p{color:#D8DEE5}
+.opt-label{color:#C98A04;font-weight:1000;text-transform:uppercase;letter-spacing:.07em;font-size:.8rem;margin:24px 0 10px}
+.size-row{display:flex;flex-wrap:wrap;gap:9px}
+.size-btn{min-width:52px;border:2px solid #FFF8EA;background:transparent;color:#FFF8EA;border-radius:14px;padding:11px 13px;font-weight:1000;transition:all .2s}
+.size-btn:hover{border-color:#E67E22;color:#E67E22;transform:translateY(-2px)}
+.size-btn.active{background:#E67E22;color:#050505;border-color:#E67E22}
+.modal .btn{width:100%;text-align:center;margin-top:28px}
+.modal-note{color:#AEB8C2!important;font-size:.9rem;text-align:center}
+/* STICKY BAR */
+.sticky-bar{position:fixed;z-index:50;left:50%;bottom:18px;transform:translate(-50%,120px);width:min(1060px,calc(100% - 28px));display:flex;align-items:center;gap:16px;background:rgba(12,12,12,.92);border:2px solid #E67E22;border-radius:999px;padding:12px 12px 12px 26px;box-shadow:0 24px 60px rgba(0,0,0,.7);backdrop-filter:blur(12px);transition:transform .45s ease}
+.sticky-bar.show{transform:translate(-50%,0)}
+.sticky-bar strong{text-transform:uppercase;letter-spacing:.04em}
+.sticky-bar span{color:#C9D4DD;font-weight:700}
+.sticky-bar .btn{margin-left:auto;padding:12px 20px;white-space:nowrap}
+.sticky-close{border:0;background:transparent;color:#FFF8EA;font-size:1.2rem;font-weight:1000;padding:6px}
+@media(max-width:700px){.carousel{min-height:560px;height:72vh}.slide-copy{bottom:86px}.car-btn{display:none}.pills{border-radius:26px}.count{display:none}.sticky-bar span{display:none}.sticky-bar{padding-left:20px}.story{padding:42px 22px}}
+footer{background:#050505!important;border-top:2px solid #E67E22!important;color:#E8EDF1!important}footer a{color:#FFF8EA!important}footer p:last-child{color:#AEB8C2!important}.footer-pride{color:#FFF8EA;font-weight:800}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}.marquee-track{animation:none;transform:none}.slide img{transform:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body class="merch-dark">
+<div class="wrap">
+<nav>
+<a class="brand-lockup" href="index.html" aria-label="The Daily Total home">
+<span class="brand-mark"><img src="logo-mark.png" alt="The Daily Total fork and dumbbell logo"></span>
+<span class="brand-text"><span class="brand-name">the<span class="brand-accent">daily</span>total</span><span class="brand-tag">Macros &middot; Workouts &middot; One total</span></span>
+</a>
+<div class="links"><a href="index.html#how">How it works</a><a href="index.html#scan">Scan</a><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="programs.html">Programs</a><a href="merch.html" aria-current="page">Merch</a><a href="index.html#trainers">Trainers</a><a href="about.html">About</a><a href="support.html">Support</a></div>
+</nav>
+
+<section class="hero" aria-roledescription="carousel" aria-label="Daily Total apparel highlights">
+<div class="carousel" id="carousel">
+<div class="slide active"><img src="merch/vneck-model.jpg" alt="Model wearing the white Daily Total V-neck tee"><span class="slide-tag">V-Neck &middot; $36</span><div class="slide-copy"><span class="kicker">Apparel collection</span><h1>Wear<br>the <em>total.</em></h1><p>Clean in front. Loud on the back. Gym fit, grocery run, main-character errands.</p><div class="hero-cta"><a class="btn" href="#shop">Shop the drop</a><button class="btn ghost" type="button" data-quick="vneck">Quick view</button></div></div></div>
+<div class="slide"><img src="merch/tank-model.jpg" alt="Model wearing the white Daily Total tank"><span class="slide-tag">Tank &middot; $32</span><div class="slide-copy"><span class="kicker">Train loud</span><h2>Macros.<br><em>Workouts.</em></h2><p>The message rides high across your shoulders, right where the work shows.</p><div class="hero-cta"><a class="btn" href="#shop">Shop the drop</a><button class="btn ghost" type="button" data-quick="tank">Quick view</button></div></div></div>
+<div class="slide"><img src="merch/hoodie-model-back.jpg" alt="Model wearing the black Daily Total zip-up hoodie, back view"><span class="slide-tag">Zip Hoodie &middot; $58</span><div class="slide-copy"><span class="kicker">One total</span><h2>Zip up.<br><em>Show up.</em></h2><p>White, gray, or black. Small logo on the chest, the whole mission on your back.</p><div class="hero-cta"><a class="btn" href="#shop">Shop the drop</a><button class="btn ghost" type="button" data-quick="hoodie">Quick view</button></div></div></div>
+<button class="car-btn car-prev" type="button" aria-label="Previous slide">&#8249;</button>
+<button class="car-btn car-next" type="button" aria-label="Next slide">&#8250;</button>
+<div class="dots" role="tablist" aria-label="Choose slide"></div>
+</div>
+<div class="coming-ribbon" role="img" aria-label="Coming soon"><span>Coming Soon</span></div>
+<div class="coming-medal" aria-hidden="true"><div><strong>Coming<br>Soon</strong><small>The Drop</small></div></div>
+</section>
+
+<div class="marquee" role="img" aria-label="Macros, Workouts, One Total. Wear The Total."><div class="marquee-track" aria-hidden="true"><div class="marquee-group"><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span></div><div class="marquee-group"><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span><span>Macros</span><span>•</span><span>Workouts</span><span>•</span><span>One Total</span><span>•</span><span>Wear The Total</span><span>•</span></div></div></div>
+
+<section id="shop">
+<div class="shop-head reveal"><h2>The <em>drop</em></h2><p>Hover or tap a piece to flip it around. Quick view for sizes, colors, and prices. Printed to order, no warehouse, no waste.</p></div>
+<div class="pills" role="group" aria-label="Filter products">
+<button class="pill active" type="button" data-filter="all" aria-pressed="true">All</button>
+<button class="pill" type="button" data-filter="vneck" aria-pressed="false">V-Neck</button>
+<button class="pill" type="button" data-filter="tank" aria-pressed="false">Tank</button>
+<button class="pill" type="button" data-filter="hoodie" aria-pressed="false">Hoodie</button>
+<span class="count" id="count">3 pieces</span>
+</div>
+
+<main class="grid" id="grid">
+<article class="card reveal" data-cat="vneck" data-id="vneck">
+<div class="card-media" data-open="vneck" tabindex="0" role="button" aria-label="Quick view White V-Neck Tee">
+<img class="front" src="merch/vneck-model.jpg" alt="Model wearing the white Daily Total V-neck tee">
+<img class="back" src="merch/vneck-back.jpg" alt="White Daily Total V-neck tee back reading Macros, Workouts, One Total">
+<span class="chip">Best seller energy</span><span class="hover-hint">Hover: back</span>
+<button class="quick" type="button" data-quick="vneck">Quick view +</button>
+</div>
+<div class="card-body"><div class="card-top"><h3>White V-Neck Tee</h3><div class="price">$36<small>plus shipping</small></div></div>
+<p>Small round logo on the left chest, The Daily Total underneath. The message sits across the upper back.</p>
+<p class="sizes">XS&ndash;XL $36 &middot; 2XL $38</p>
+<div class="swatches"><button class="swatch active" type="button" style="background:#fff" aria-label="White" data-swatch="merch/vneck-model.jpg" data-swatch-back="merch/vneck-back.jpg" data-label="White"></button><span class="swatch-label">White</span></div>
+<span class="coming">Coming soon</span></div>
+</article>
+
+<article class="card reveal" data-cat="tank" data-id="tank">
+<div class="card-media" data-open="tank" tabindex="0" role="button" aria-label="Quick view White Tank">
+<img class="front" src="merch/tank-model.jpg" alt="Model wearing the white Daily Total tank">
+<img class="back" src="merch/tank-back.jpg" alt="White Daily Total tank back reading Macros, Workouts, One Total high across the shoulders">
+<span class="chip">Gym day</span><span class="hover-hint">Hover: back</span>
+<button class="quick" type="button" data-quick="tank">Quick view +</button>
+</div>
+<div class="card-body"><div class="card-top"><h3>White Tank</h3><div class="price">$32<small>plus shipping</small></div></div>
+<p>Small round logo on the left chest, The Daily Total underneath. The message sits high across the shoulders.</p>
+<p class="sizes">XS&ndash;XL $32 &middot; 2XL $34</p>
+<div class="swatches"><button class="swatch active" type="button" style="background:#fff" aria-label="White" data-swatch="merch/tank-model.jpg" data-swatch-back="merch/tank-back.jpg" data-label="White"></button><span class="swatch-label">White</span></div>
+<span class="coming">Coming soon</span></div>
+</article>
+
+<article class="card reveal" data-cat="hoodie" data-id="hoodie">
+<div class="card-media" data-open="hoodie" tabindex="0" role="button" aria-label="Quick view Zip-Up Hoodie">
+<img class="front" src="merch/hoodie-black-front.jpg" alt="Black Daily Total zip-up hoodie front with small round logo on the left chest">
+<img class="back" src="merch/hoodie-model-back.jpg" alt="Model wearing the black Daily Total zip-up hoodie, back view">
+<span class="chip">3 colors</span><span class="hover-hint">Hover: back</span>
+<button class="quick" type="button" data-quick="hoodie">Quick view +</button>
+</div>
+<div class="card-body"><div class="card-top"><h3>Zip-Up Hoodie</h3><div class="price">$58<small>plus shipping</small></div></div>
+<p>Small round logo on the left chest, The Daily Total underneath, and Macros &middot; Workouts &middot; One Total across the back.</p>
+<p class="sizes">XS&ndash;XL $58 &middot; 2XL $62</p>
+<div class="swatches">
+<button class="swatch" type="button" style="background:#fff" aria-label="White hoodie" data-swatch="merch/hoodie-white-front.jpg" data-swatch-back="merch/hoodie-black-back.jpg" data-label="White"></button>
+<button class="swatch" type="button" style="background:#9aa3ab" aria-label="Gray hoodie" data-swatch="merch/hoodie-gray-front.jpg" data-swatch-back="merch/hoodie-black-back.jpg" data-label="Gray"></button>
+<button class="swatch active" type="button" style="background:#111" aria-label="Black hoodie" data-swatch="merch/hoodie-black-front.jpg" data-swatch-back="merch/hoodie-model-back.jpg" data-label="Black"></button>
+<span class="swatch-label">Black</span></div>
+<span class="coming">Coming soon</span></div>
+</article>
+</main>
+</section>
+
+<section class="story reveal">
+<h2>Be first when the store opens.</h2>
+<p>Ordering will open through our print-on-demand store once samples are checked for fit, placement, and print quality. No checkout here yet, and no pretending otherwise. Email us and we will let you know when your size is ready to order.</p>
+<a class="btn" href="mailto:thedailytotal.com@gmail.com?subject=Daily%20Total%20merch%20interest">Email me when it opens</a>
+</section>
+<p class="fineprint">Prices are planned launch prices before shipping and tax. Each piece is printed to order, so production and shipping times will be shown at checkout when the store opens.</p>
+
+<footer>
+<p><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="programs.html">Programs</a> &middot; <a href="merch.html">Merch</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="community.html">Community Guidelines</a> &middot; <a href="partnerships.html">Partnerships</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="support.html">Support</a></p>
+<p class="footer-tagline">A macro and exercise tracker simple enough for beginners, powerful enough for advanced lifters.</p>
+<p class="footer-pride"><svg class="pride-flag" viewBox="0 0 60 36" role="img" aria-label="Progress Pride flag"><rect width="60" height="6" fill="#E40303"/><rect y="6" width="60" height="6" fill="#FF8C00"/><rect y="12" width="60" height="6" fill="#FFED00"/><rect y="18" width="60" height="6" fill="#008026"/><rect y="24" width="60" height="6" fill="#244EE5"/><rect y="30" width="60" height="6" fill="#732982"/><polygon points="0,0 24,18 0,36 0,33.3 20.4,18 0,2.7" fill="#000"/><polygon points="0,2.7 20.4,18 0,33.3 0,30.6 16.8,18 0,5.4" fill="#613915"/><polygon points="0,5.4 16.8,18 0,30.6 0,27.9 13.2,18 0,8.1" fill="#74D7EE"/><polygon points="0,8.1 13.2,18 0,27.9 0,25.2 9.6,18 0,10.8" fill="#FFAFC8"/><polygon points="0,10.8 9.6,18 0,25.2" fill="#FFF"/></svg><span>We're an LGBTQIA+ owned and operated company.</span></p>
+<p>&copy; 2026 The Daily Total. All rights reserved.</p>
+</footer>
+</div>
+
+<div class="modal-back" id="modalBack" aria-hidden="true">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+<div class="modal-media"><img id="mImg" src="merch/vneck-model.jpg" alt="">
+<div class="modal-view"><button type="button" id="mFront" class="active">Front</button><button type="button" id="mBack">Back</button></div></div>
+<div class="modal-body">
+<button class="modal-close" type="button" id="mClose" aria-label="Close quick view">&times;</button>
+<span class="kicker" id="mKicker">Quick view</span>
+<h3 id="mTitle">White V-Neck Tee</h3>
+<div class="m-price"><span id="mPrice">$36</span> <small>plus shipping</small></div>
+<p id="mDesc"></p>
+<div id="mColorWrap"><p class="opt-label">Color: <span id="mColorLabel">White</span></p><div class="swatches" id="mColors"></div></div>
+<p class="opt-label">Size</p>
+<div class="size-row" id="mSizes"></div>
+<a class="btn" id="mCta" href="mailto:thedailytotal.com@gmail.com?subject=Daily%20Total%20merch%20interest">Coming soon &middot; email me</a>
+<p class="modal-note">Printed to order when the store opens. No checkout yet.</p>
+</div>
+</div>
+</div>
+
+<div class="sticky-bar" id="stickyBar">
+<strong>Drop loading</strong><span>V-Neck $36 &middot; Tank $32 &middot; Hoodie $58</span>
+<a class="btn" href="mailto:thedailytotal.com@gmail.com?subject=Daily%20Total%20merch%20interest">Email me when it opens</a>
+<button class="sticky-close" type="button" id="stickyClose" aria-label="Dismiss bar">&times;</button>
+</div>
+
+<noscript><style>.reveal{opacity:1;transform:none}.slide{position:relative;opacity:1;visibility:visible}.carousel{height:auto}.quick{opacity:1;transform:none}</style></noscript>
+<script>
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* reveal */
+var els=document.querySelectorAll(".reveal");
+if(reduced||!("IntersectionObserver" in window)){els.forEach(function(el){el.classList.add("in")});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});els.forEach(function(el){io.observe(el)});}
+/* carousel */
+var slides=[].slice.call(document.querySelectorAll(".slide")),dotsWrap=document.querySelector(".dots"),cur=0,timer=null;
+slides.forEach(function(_,i){var d=document.createElement("button");d.className="dot"+(i===0?" active":"");d.type="button";d.setAttribute("aria-label","Go to slide "+(i+1));d.addEventListener("click",function(){go(i);restart();});dotsWrap.appendChild(d);});
+var dots=[].slice.call(dotsWrap.children);
+function go(i){cur=(i+slides.length)%slides.length;slides.forEach(function(s,j){s.classList.toggle("active",j===cur)});dots.forEach(function(d,j){d.classList.toggle("active",j===cur)});}
+function restart(){if(reduced)return;clearInterval(timer);timer=setInterval(function(){go(cur+1)},5200);}
+document.querySelector(".car-prev").addEventListener("click",function(){go(cur-1);restart();});
+document.querySelector(".car-next").addEventListener("click",function(){go(cur+1);restart();});
+var hero=document.querySelector(".hero");
+hero.addEventListener("mouseenter",function(){clearInterval(timer)});
+hero.addEventListener("mouseleave",restart);
+hero.addEventListener("focusin",function(){clearInterval(timer)});
+hero.addEventListener("focusout",restart);
+var tx=null;
+hero.addEventListener("touchstart",function(e){tx=e.touches[0].clientX},{passive:true});
+hero.addEventListener("touchend",function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>42){go(cur+(dx<0?1:-1));restart();}tx=null;},{passive:true});
+restart();
+/* filter */
+var pills=document.querySelectorAll(".pill"),cards=document.querySelectorAll(".card"),count=document.getElementById("count");
+pills.forEach(function(p){p.addEventListener("click",function(){
+pills.forEach(function(x){x.classList.remove("active");x.setAttribute("aria-pressed","false")});
+p.classList.add("active");p.setAttribute("aria-pressed","true");
+var f=p.getAttribute("data-filter"),n=0;
+cards.forEach(function(c){var show=f==="all"||c.getAttribute("data-cat")===f;c.classList.toggle("hide",!show);if(show){n++;c.classList.add("in");}});
+count.textContent=n+(n===1?" piece":" pieces");
+});});
+/* swatches on cards */
+document.querySelectorAll(".card").forEach(function(card){
+var front=card.querySelector(".front"),back=card.querySelector(".back"),label=card.querySelector(".swatch-label");
+card.querySelectorAll("[data-swatch]").forEach(function(sw){sw.addEventListener("click",function(e){e.stopPropagation();
+card.querySelectorAll("[data-swatch]").forEach(function(x){x.classList.remove("active")});
+sw.classList.add("active");front.src=sw.getAttribute("data-swatch");back.src=sw.getAttribute("data-swatch-back");if(label)label.textContent=sw.getAttribute("data-label");
+});});
+});
+/* products + modal */
+var PRODUCTS={
+vneck:{title:"White V-Neck Tee",price:36,price2xl:38,desc:"Small round logo on the left chest, The Daily Total underneath. The message sits across the upper back.",front:"merch/vneck-model.jpg",back:"merch/vneck-back.jpg",alt:"Model wearing the white Daily Total V-neck tee",colors:[{name:"White",css:"#fff",front:"merch/vneck-model.jpg",back:"merch/vneck-back.jpg"}]},
+tank:{title:"White Tank",price:32,price2xl:34,desc:"Small round logo on the left chest, The Daily Total underneath. The message sits high across the shoulders.",front:"merch/tank-model.jpg",back:"merch/tank-back.jpg",alt:"Model wearing the white Daily Total tank",colors:[{name:"White",css:"#fff",front:"merch/tank-model.jpg",back:"merch/tank-back.jpg"}]},
+hoodie:{title:"Zip-Up Hoodie",price:58,price2xl:62,desc:"Small round logo on the left chest, The Daily Total underneath, and Macros \u00B7 Workouts \u00B7 One Total across the back.",front:"merch/hoodie-black-front.jpg",back:"merch/hoodie-model-back.jpg",alt:"Black Daily Total zip-up hoodie",colors:[{name:"White",css:"#fff",front:"merch/hoodie-white-front.jpg",back:"merch/hoodie-black-back.jpg"},{name:"Gray",css:"#9aa3ab",front:"merch/hoodie-gray-front.jpg",back:"merch/hoodie-black-back.jpg"},{name:"Black",css:"#111",front:"merch/hoodie-black-front.jpg",back:"merch/hoodie-model-back.jpg"}]}
+};
+var backEl=document.getElementById("modalBack"),mImg=document.getElementById("mImg"),mTitle=document.getElementById("mTitle"),mPrice=document.getElementById("mPrice"),mDesc=document.getElementById("mDesc"),mSizes=document.getElementById("mSizes"),mColors=document.getElementById("mColors"),mColorLabel=document.getElementById("mColorLabel"),mFront=document.getElementById("mFront"),mBack=document.getElementById("mBack"),mCta=document.getElementById("mCta");
+var current=null,view="front",size="M",lastFocus=null;
+var SIZES=["XS","S","M","L","XL","2XL"];
+function price(){return size==="2XL"?current.price2xl:current.price;}
+function renderModal(){
+mTitle.textContent=current.title;mDesc.textContent=current.desc;
+mPrice.textContent="$"+price();
+mImg.src=view==="front"?current.front:current.back;mImg.alt=current.alt+" ("+view+" view)";
+mFront.classList.toggle("active",view==="front");mBack.classList.toggle("active",view==="back");
+mCta.href="mailto:thedailytotal.com@gmail.com?subject="+encodeURIComponent("Daily Total merch: "+current.title+" "+size)+"&body="+encodeURIComponent("Email me when the "+current.title+" ("+mColorLabel.textContent+", size "+size+", $"+price()+" plus shipping) opens for ordering.");
+}
+function openModal(id){
+current=JSON.parse(JSON.stringify(PRODUCTS[id]));view="front";size="M";lastFocus=document.activeElement;
+mColors.innerHTML="";
+current.colors.forEach(function(c,i){
+var b=document.createElement("button");b.type="button";b.className="swatch"+(c.name==="Black"||current.colors.length===1?" active":"");b.style.background=c.css;b.setAttribute("aria-label",c.name+" color");
+if(b.classList.contains("active")){current.front=c.front;current.back=c.back;mColorLabel.textContent=c.name;}
+b.addEventListener("click",function(){mColors.querySelectorAll(".swatch").forEach(function(x){x.classList.remove("active")});b.classList.add("active");current.front=c.front;current.back=c.back;mColorLabel.textContent=c.name;renderModal();});
+mColors.appendChild(b);
+});
+mSizes.innerHTML="";
+SIZES.forEach(function(s){
+var b=document.createElement("button");b.type="button";b.className="size-btn"+(s===size?" active":"");b.textContent=s;b.setAttribute("aria-pressed",s===size?"true":"false");
+b.addEventListener("click",function(){size=s;mSizes.querySelectorAll(".size-btn").forEach(function(x){x.classList.toggle("active",x.textContent===s);x.setAttribute("aria-pressed",x.textContent===s?"true":"false")});renderModal();});
+mSizes.appendChild(b);
+});
+renderModal();
+backEl.classList.add("open");backEl.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
+document.getElementById("mClose").focus();
+}
+function closeModal(){backEl.classList.remove("open");backEl.setAttribute("aria-hidden","true");document.body.style.overflow="";if(lastFocus)lastFocus.focus();}
+document.querySelectorAll("[data-quick]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();openModal(b.getAttribute("data-quick"));});});
+document.querySelectorAll("[data-open]").forEach(function(el){
+el.addEventListener("click",function(){openModal(el.getAttribute("data-open"));});
+el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();openModal(el.getAttribute("data-open"));}});
+});
+document.getElementById("mClose").addEventListener("click",closeModal);
+backEl.addEventListener("click",function(e){if(e.target===backEl)closeModal();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&backEl.classList.contains("open"))closeModal();});
+mFront.addEventListener("click",function(){view="front";renderModal();});
+mBack.addEventListener("click",function(){view="back";renderModal();});
+/* sticky bar */
+var bar=document.getElementById("stickyBar"),dismissed=false;
+document.getElementById("stickyClose").addEventListener("click",function(){dismissed=true;bar.classList.remove("show");});
+function onScroll(){if(!dismissed)bar.classList.toggle("show",window.scrollY>620);}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
