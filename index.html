@@ -7,6 +7,18 @@
 <meta name="description" content="A macro and exercise tracker simple enough for beginners, powerful enough for advanced lifters. Now in iOS beta through TestFlight.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css?v=46">
+<style>@media(min-width:700px){.programs-section .pricing.program-grid{grid-template-columns:1fr 1fr}}
+.recomp-ticker{overflow:hidden;background:#102A43;color:#FFF8EA;border:2px solid #E67E22;border-radius:999px;margin:14px 0 4px;padding:11px 0;font-weight:900;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.recomp-ticker-track{display:inline-block;min-width:200%;animation:recompTicker 22s linear infinite}
+.recomp-ticker a{color:#FFF8EA;text-decoration:none}
+.recomp-ticker .tick-price{color:#F39C3C}
+@keyframes recompTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.recomp-ticker-track{animation:none;min-width:0;text-align:center;display:block}}
+.program-card.recomp-card{background:linear-gradient(160deg,#102A43,#1D4E5F);color:#FFF8EA;border:2px solid #E67E22;box-shadow:0 16px 34px rgba(16,42,67,.28)}
+.program-card.recomp-card h3,.program-card.recomp-card .amount{color:#FFF8EA}
+.program-card.recomp-card .per{color:#F6D365}
+.program-card.recomp-card .program-card-more{color:#F39C3C}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,6 +86,7 @@
 </a>
 <div class="links"><a href="#how">How it works</a><a href="#scan">Scan</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="programs.html">Programs</a><a href="merch.html?v=20261217-beanie">Merch</a><a href="#trainers">Trainers</a><a href="about.html">About</a><a href="support.html">Support</a></div>
 </nav>
+<div class="recomp-ticker" aria-label="Recomp: Lose Fat, Keep Building. $99. Coming soon."><div class="recomp-ticker-track"><a href="recomp.html">Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; </a><a href="recomp.html" aria-hidden="true" tabindex="-1">Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; </a></div></div>
 <section class="reveal watch-section" style="text-align:center;margin:18px 0 6px">
 <div class="doc" style="text-align:center">
 <p><strong>Watch: How to use the app</strong></p>
@@ -381,7 +394,7 @@
 <span class="badge" style="display:table;margin:0 auto 14px">Programs &middot; Coming soon</span>
 <h2>Programs that load right into your day.</h2>
 <p class="sub">Prewritten training programs built for The Daily Total, coming after launch. One-time purchase, yours to repeat. Join the waitlist and we will email you first.</p>
-<div class="pricing">
+<div class="pricing program-grid">
 <a class="card price program-card" href="programs.html#start-strong" aria-label="See Start Strong on the programs page">
 <h3>Start Strong</h3>
 <div class="amount">$49.99</div>
@@ -394,6 +407,12 @@
 <div class="per">one time &middot; 12 weeks</div>
 <span class="program-card-more">See this program &rarr;</span>
 </a>
+<a class="card price program-card recomp-card" href="recomp.html" aria-label="See Recomp on the programs page">
+<h3>Recomp: Lose Fat, Keep Building</h3>
+<div class="amount">$99</div>
+<div class="per">one time &middot; 16 weeks</div>
+<span class="program-card-more">See this program &rarr;</span>
+</a>
 <a class="card price program-card" href="programs.html#lean-bulk" aria-label="See Lean Bulk on the programs page">
 <h3>Lean Bulk</h3>
 <div class="amount">$89.99</div>
@@ -401,7 +420,7 @@
 <span class="program-card-more">See this program &rarr;</span>
 </a>
 </div>
-<p class="bundle-line"><a class="bundle-link" href="programs.html#bundle" aria-label="See The Full Year Bundle on the programs page"><strong>The Full Year Bundle: $149.99</strong> &middot; all three programs together, thirty-two weeks of training. <span class="program-card-more">See the bundle &rarr;</span></a></p>
+<p class="bundle-line"><a class="bundle-link" href="programs.html#bundle" aria-label="See The Full Year Bundle on the programs page"><strong>The Full Year Bundle: $179.99</strong> &middot; all four programs together, forty-eight weeks of training. <span class="program-card-more">See the bundle &rarr;</span></a></p>
 <p class="programs-cta"><a class="cta" href="programs.html">SEE THE PROGRAMS</a></p>
 </section>
 

@@ -20,6 +20,12 @@
 .see-app{display:inline-block;background:linear-gradient(135deg,#177E6E,#0E5A4F);color:#fff!important;font-size:1.2rem;font-weight:800;border-radius:999px;padding:18px 34px;margin-top:18px;text-decoration:none;box-shadow:0 10px 26px rgba(23,126,110,.4);animation:comingPulse 1.8s ease-in-out infinite}
 .rules-details summary{cursor:pointer;display:block;text-align:center;background:linear-gradient(135deg,#F39C3C,#E67E22);color:#fff;font-size:1.35rem;font-weight:800;border-radius:999px;padding:18px 24px;box-shadow:0 10px 26px rgba(230,126,34,.4);list-style:none}
 .rules-details summary::-webkit-details-marker{display:none}
+@media(min-width:700px){.pricing.program-grid{grid-template-columns:1fr 1fr}}
+.card.price.recomp-card{background:linear-gradient(160deg,#102A43,#1D4E5F);color:#FFF8EA;border:2px solid #E67E22;box-shadow:0 16px 34px rgba(16,42,67,.28)}
+.card.price.recomp-card h3,.card.price.recomp-card .amount{color:#FFF8EA}
+.card.price.recomp-card .per{color:#F6D365}
+.card.price.recomp-card .macro-note{background:rgba(255,248,234,.12);color:#FFF8EA}
+.card.price.recomp-card .macro-note b{color:#F6D365}
 </style>
 </head>
 <body>
@@ -42,7 +48,7 @@
 
 <h2 class="reveal" style="text-align:center">Pick your program</h2>
 <p class="sub" style="text-align:center">One-time purchase inside the app. No subscription added, no renewals. Programs open after launch, join the waitlist below and we will email you first.</p>
-<div class="reveal pricing">
+<div class="reveal pricing program-grid">
 <div class="card price program-anchor" id="start-strong">
 <h3>Start Strong</h3>
 <div class="amount">$49.99</div>
@@ -59,6 +65,16 @@
 <ul><li>Lose fat, keep your strength</li><li>Step goals that climb weekly</li><li>Protein-first macro targets</li><li>Close-out food suggestions</li><li>Sample day menu included as a gift</li><li>Repeat it any time</li></ul>
 <p><a class="cta" href="#program-waitlist">JOIN THE WAITLIST</a></p>
 </div>
+<div class="card price recomp-card program-anchor" id="recomp">
+<span class="badge">New</span>
+<h3>Recomp: Lose Fat, Keep Building</h3>
+<div class="amount">$99</div>
+<div class="per">one time &middot; 16 weeks &middot; 4 days a week</div>
+<p class="macro-note"><b>Macros:</b> high protein with carbs placed around your training, so you can chase a leaner waist while you keep getting stronger. Your exact protein, carbs, and fat targets per day are calculated for you inside the program.</p>
+<p><a href="recomp.html"><strong>See the Recomp page &rarr;</strong></a></p>
+<ul><li>Built for the middle road</li><li>Progress judged by waist, photos, and strength</li><li>No crash diet, no punishment cardio</li><li>Sleep and steps that protect your muscle</li><li>Sample day menus included as a gift</li><li>Repeat it any time</li></ul>
+<p><a class="cta" href="#program-waitlist">JOIN THE WAITLIST</a></p>
+</div>
 <div class="card price featured program-anchor" id="lean-bulk">
 <span class="badge">Build muscle</span>
 <h3>Lean Bulk</h3>
@@ -72,8 +88,8 @@
 
 <div class="doc reveal program-anchor" id="bundle" style="text-align:center">
 <span class="badge">Best value</span>
-<h2>The Full Year Bundle: $149.99</h2>
-<p>Start Strong, Strong and Lean, and Lean Bulk together. Thirty-two weeks of training that grows with you, from first workout to a full year of progress. Save $59.98 versus buying separately. Your macros change with each phase, from gentle start to surplus to protein-first deficit.</p>
+<h2>The Full Year Bundle: $179.99</h2>
+<p>Start Strong, Strong and Lean, Recomp, and Lean Bulk together. Forty-eight weeks of training that grows with you, from first workout to a full year of progress. Save $128.98 versus buying separately. Your macros change with each phase, from gentle start to protein-first deficit to recomp to surplus.</p>
 <p><a class="cta" href="#program-waitlist">JOIN THE WAITLIST</a></p>
 <p class="fineprint">Purchases will be handled inside the app through the App Store. Prices may change before launch; waitlist members hear first.</p>
 </div>
@@ -94,7 +110,7 @@
 <p>Tell us which program you want and we will email you when programs open. No payment now.</p>
 <label>Your name<br><input id="pw-name" type="text" autocomplete="name" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
 <label>Email<br><input id="pw-email" type="email" autocomplete="email" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
-<label>Which program?<br><select id="pw-program" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem;background:#fff"><option>Start Strong ($49.99)</option><option>Strong and Lean ($69.99)</option><option>Lean Bulk ($89.99)</option><option>Full Year Bundle ($149.99)</option><option>Not sure yet</option></select></label>
+<label>Which program?<br><select id="pw-program" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem;background:#fff"><option>Start Strong ($49.99)</option><option>Strong and Lean ($69.99)</option><option>Recomp: Lose Fat, Keep Building ($99)</option><option>Lean Bulk ($89.99)</option><option>Full Year Bundle ($179.99)</option><option>Not sure yet</option></select></label>
 <label>Your goal<br><select id="pw-goal" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem;background:#fff"><option>Lose fat</option><option>Build muscle</option><option>Get stronger</option><option>Start training for the first time</option><option>Stay consistent</option></select></label>
 <label>Anything we should know?<br><textarea id="pw-notes" rows="3" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></textarea></label>
 <p style="text-align:center"><button class="cta" type="button" onclick="sendWaitlist()" style="border:0;cursor:pointer">JOIN THE WAITLIST</button></p>
@@ -108,7 +124,7 @@
 <label>Email<br><input id="tr-email" type="email" autocomplete="email" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
 <label>Certification<br><input id="tr-cert" type="text" placeholder="NASM, ACE, ISSA, other" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
 <label>Gym or studio, and city<br><input id="tr-gym" type="text" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem"></label>
-<label>Program you would review<br><select id="tr-program" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem;background:#fff"><option>Start Strong</option><option>Strong and Lean</option><option>Lean Bulk</option><option>Any of them</option></select></label>
+<label>Program you would review<br><select id="tr-program" style="width:100%;padding:14px;border:2px solid #E67E22;border-radius:14px;font-size:1rem;background:#fff"><option>Start Strong</option><option>Strong and Lean</option><option>Recomp: Lose Fat, Keep Building</option><option>Lean Bulk</option><option>Any of them</option></select></label>
 <p style="text-align:center"><button class="cta" type="button" onclick="sendTrainerReview()" style="border:0;cursor:pointer">APPLY TO REVIEW</button></p>
 </div>
 <script>
