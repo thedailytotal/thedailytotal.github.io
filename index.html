@@ -18,6 +18,16 @@
 .program-card.recomp-card h3,.program-card.recomp-card .amount{color:#FFF8EA}
 .program-card.recomp-card .per{color:#F6D365}
 .program-card.recomp-card .program-card-more{color:#F39C3C}
+.consumer-advantage-btn{position:relative;display:block;overflow:hidden;max-width:760px;margin:22px auto 8px;padding:22px 24px;border-radius:22px;background:linear-gradient(135deg,#E67E22,#F39C3C);color:#102A43!important;text-decoration:none!important;text-align:center;box-shadow:0 14px 34px rgba(230,126,34,.38),0 0 0 3px rgba(243,156,60,.35);animation:consumerPulse 2.6s ease-in-out infinite}
+.consumer-advantage-btn::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:consumerShine 3.4s ease-in-out infinite;pointer-events:none}
+.consumer-advantage-btn .ca-kicker{display:block;font-size:.82rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#FFF8EA;text-shadow:0 1px 2px rgba(16,42,67,.35)}
+.consumer-advantage-btn .ca-headline{display:block;margin:6px 0 4px;font-size:clamp(1.35rem,5vw,1.9rem);line-height:1.18;font-weight:900}
+.consumer-advantage-btn .ca-sub{display:block;font-size:1.05rem;font-weight:800;color:#FFF8EA;text-shadow:0 1px 2px rgba(16,42,67,.35)}
+.consumer-advantage-btn .ca-arrow{display:inline-block;animation:consumerArrow 1.6s ease-in-out infinite}
+@keyframes consumerPulse{0%,100%{transform:scale(1);box-shadow:0 14px 34px rgba(230,126,34,.38),0 0 0 3px rgba(243,156,60,.35)}50%{transform:scale(1.018);box-shadow:0 18px 42px rgba(230,126,34,.5),0 0 0 7px rgba(243,156,60,.22)}}
+@keyframes consumerShine{0%,55%{left:-80%}85%,100%{left:130%}}
+@keyframes consumerArrow{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+@media(prefers-reduced-motion:reduce){.consumer-advantage-btn,.consumer-advantage-btn::after,.consumer-advantage-btn .ca-arrow{animation:none}}
 .hero-headline{font-size:clamp(1.35rem,3.2vw,1.9rem);line-height:1.25;font-weight:800;color:#E67E22;margin:.35em 0 .15em;max-width:22em}
 </style>
 <script type="application/ld+json">
@@ -406,7 +416,7 @@
 </div>
 </div>
 <p class="fineprint">The Daily Total is in beta and is not on the App Store yet. Pricing above is the planned launch pricing. The beta is free while testing.</p>
-<p class="fineprint"><a href="consumer-advantage.html"><strong>Consumer Advantage: We do the heavy lifting other apps leave to you. Compare features and pricing &rarr;</strong></a></p>
+<a class="consumer-advantage-btn" href="consumer-advantage.html" aria-label="Consumer Advantage: compare features and pricing"><span class="ca-kicker">Consumer Advantage</span><span class="ca-headline">We do the heavy lifting other apps leave to you.</span><span class="ca-sub">Compare features and pricing <span class="ca-arrow" aria-hidden="true">&rarr;</span></span></a>
 
 <section class="reveal programs-section" id="programs">
 <span class="badge" style="display:table;margin:0 auto 14px">Programs &middot; Coming soon</span>
