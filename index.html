@@ -3,8 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Daily Total: Macro and Exercise Tracker</title>
-<meta name="description" content="A macro and exercise tracker simple enough for beginners, powerful enough for advanced lifters. Now in iOS beta through TestFlight.">
+<title>The Daily Total | Macro Tracker &amp; Workout Tracker</title>
+<link rel="canonical" href="https://thedailytotal.com/">
+<meta name="theme-color" content="#0E2A26">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Daily Total">
+<meta property="og:title" content="The Daily Total | Macro Tracker &amp; Workout Tracker">
+<meta property="og:description" content="Macro tracker and workout tracker in one daily total. Close Out meal suggestions and weigh-in check-in tell you what to do next. Now in iOS beta through TestFlight.">
+<meta property="og:url" content="https://thedailytotal.com/">
+<meta property="og:image" content="https://thedailytotal.com/logo-mark.png">
+<meta property="og:image:alt" content="The Daily Total logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Daily Total | Macro Tracker &amp; Workout Tracker">
+<meta name="twitter:description" content="Macro tracker and workout tracker in one daily total. Close Out meal suggestions and weigh-in check-in tell you what to do next. Now in iOS beta through TestFlight.">
+<meta name="twitter:image" content="https://thedailytotal.com/logo-mark.png">
+<meta name="description" content="Macro tracker and workout tracker in one daily total. Close Out meal suggestions and weigh-in check-in tell you what to do next. Now in iOS beta through TestFlight.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css?v=46">
 <style>@media(min-width:700px){.programs-section .pricing.program-grid{grid-template-columns:1fr 1fr}}
@@ -49,7 +63,11 @@
         "addressLocality": "Berwyn",
         "addressRegion": "IL",
         "addressCountry": "US"
-      }
+      },
+      "sameAs": [
+        "https://www.instagram.com/thedailytotal",
+        "https://www.tiktok.com/@thedailytotal"
+      ]
     },
     {
       "@type": "WebSite",
@@ -60,28 +78,53 @@
       "@type": "SoftwareApplication",
       "name": "The Daily Total",
       "applicationCategory": "HealthApplication",
-      "operatingSystem": "iOS, Android",
-      "description": "A macro and exercise tracker simple enough for beginners, powerful enough for advanced lifters.",
+      "operatingSystem": "iOS",
+      "description": "Macro tracker and workout tracker in one daily total, with Close Out meal suggestions and weigh-in check-in. Now in iOS beta through TestFlight; subscriptions are not purchasable yet.",
       "url": "https://thedailytotal.com/",
       "offers": [
         {
           "@type": "Offer",
           "price": "12.99",
           "priceCurrency": "USD",
-          "description": "Monthly after a 7-day free trial"
+          "availability": "https://schema.org/PreOrder",
+          "description": "Premium monthly after a 7-day free trial, planned launch pricing"
         },
         {
           "@type": "Offer",
           "price": "99.99",
           "priceCurrency": "USD",
-          "description": "Yearly"
+          "availability": "https://schema.org/PreOrder",
+          "description": "Premium yearly after a 7-day free trial, planned launch pricing"
+        },
+        {
+          "@type": "Offer",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/PreOrder",
+          "description": "Premium Plus monthly, planned launch pricing"
         },
         {
           "@type": "Offer",
           "price": "149.99",
           "priceCurrency": "USD",
-          "description": "Founding Lifetime, one-time payment, launch only"
+          "availability": "https://schema.org/PreOrder",
+          "description": "Premium Plus yearly, planned launch pricing"
+        },
+        {
+          "@type": "Offer",
+          "price": "149.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/PreOrder",
+          "description": "Founding Lifetime one-time payment, launch only, planned launch pricing"
         }
+      ],
+      "featureList": [
+        "Macro tracker with protein, carbs and fat targets",
+        "Workout tracker with sets, reps and rest timers",
+        "Close Out full-meal suggestions ranked by macros still needed",
+        "Weigh-in check-in with a small, capped target adjustment",
+        "Barcode scanning",
+        "Apple Health steps, sleep and heart rate with permission"
       ]
     }
   ]
@@ -161,7 +204,7 @@
 <div class="macro-combined">
 <span class="badge">MACROS, EXPLAINED</span>
 <h2 style="font-size:clamp(1.05rem,5vw,2rem);white-space:nowrap">New to macros? Here you go.</h2>
-<div class="macro-combined-photo"><img src="macro-food.jpg" alt="A plate of protein, vegetables, and grains"><div class="macro-combined-fade"></div></div>
+<div class="macro-combined-photo"><img src="macro-food.jpg" alt="A plate of protein, vegetables, and grains" loading="lazy" decoding="async"><div class="macro-combined-fade"></div></div>
 </div>
 
 <div class="doc">
@@ -358,7 +401,7 @@
 </div>
 
 <div class="reveal card beta-footer">
-<img src="icon.png" alt="The Daily Total app icon">
+<img src="icon.png" alt="The Daily Total app icon" loading="lazy" decoding="async">
 <h2 style="margin:12px 0 6px">Help test The Daily Total</h2>
 <p>Early access before launch, a say in shaping the app, and free while in beta. iPhone through TestFlight now. Android list open while Google Play setup is underway: <a href="mailto:thedailytotal.com@gmail.com?subject=Android%20beta%20interest">thedailytotal.com@gmail.com</a>.</p>
 <div class="download-area">
@@ -376,7 +419,7 @@
 <div class="trainer-divider" aria-hidden="true"><span class="trainer-line"></span><svg viewBox="0 0 120 60" class="trainer-dumbbell"><g fill="#E67E22"><rect x="34" y="24" width="52" height="12" rx="6"/><rect x="22" y="10" width="12" height="40" rx="5"/><rect x="86" y="10" width="12" height="40" rx="5"/><rect x="10" y="18" width="10" height="24" rx="5"/><rect x="100" y="18" width="10" height="24" rx="5"/></g></svg><span class="trainer-line"></span></div>
 <section id="trainers" class="reveal">
 <div class="section-bar"><div><h2>Built for trainers, too.</h2><p>Share a workout by code. Clients choose what progress to share back. More trainer tools are coming.</p></div></div>
-<div class="macro-photo"><img src="trainer-band.jpg" alt="A trainer coaching a client through a dumbbell workout"><div class="macro-photo-gradient"></div></div>
+<div class="macro-photo"><img src="trainer-band.jpg" alt="A trainer coaching a client through a dumbbell workout" loading="lazy" decoding="async"><div class="macro-photo-gradient"></div></div>
 
 <div class="grid">
 <div class="card"><h3>Share a workout</h3><p>Send a workout to a client or training partner as a simple code. No account needed for them to receive it.</p></div>
@@ -467,7 +510,7 @@
 </div>
 
 <footer>
-<p><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="merch.html?v=20261217-beanie">Merch</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="community.html">Community Guidelines</a> &middot; <a href="partnerships.html">Partnerships</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="support.html">Support</a> &middot; <a href="consumer-advantage.html">Consumer Advantage</a></p>
+<p><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="programs.html">Programs</a> &middot; <a href="tutorial.html">Tutorial</a> &middot; <a href="merch.html?v=20261217-beanie">Merch</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="community.html">Community Guidelines</a> &middot; <a href="partnerships.html">Partnerships</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="support.html">Support</a> &middot; <a href="consumer-advantage.html">Consumer Advantage</a></p>
 <p class="footer-tagline">A macro and exercise tracker simple enough for beginners, powerful enough for advanced lifters.</p>
 <p class="footer-pride" style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;color:#FFF8EA;font-weight:600"><svg class="pride-flag" width="36" height="22" style="width:36px;height:22px;flex:0 0 auto;border-radius:3px" viewBox="0 0 60 36" role="img" aria-label="Progress Pride flag"><rect width="60" height="6" fill="#E40303"/><rect y="6" width="60" height="6" fill="#FF8C00"/><rect y="12" width="60" height="6" fill="#FFED00"/><rect y="18" width="60" height="6" fill="#008026"/><rect y="24" width="60" height="6" fill="#244EE5"/><rect y="30" width="60" height="6" fill="#732982"/><polygon points="0,0 24,18 0,36 0,33.3 20.4,18 0,2.7" fill="#000"/><polygon points="0,2.7 20.4,18 0,33.3 0,30.6 16.8,18 0,5.4" fill="#613915"/><polygon points="0,5.4 16.8,18 0,30.6 0,27.9 13.2,18 0,8.1" fill="#74D7EE"/><polygon points="0,8.1 13.2,18 0,27.9 0,25.2 9.6,18 0,10.8" fill="#FFAFC8"/><polygon points="0,10.8 9.6,18 0,25.2" fill="#FFF"/></svg><span>We're an LGBTQIA+ owned and operated company.</span></p>
 <p>&copy; 2026 The Daily Total. All rights reserved.</p>
