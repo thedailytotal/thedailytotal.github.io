@@ -133,6 +133,20 @@
 }
 </script>
 <meta name="recomp-version" content="20261217-recomp4">
+<style>
+.overload-band{display:none;margin:18px 0;border:4px solid #FFD400;border-radius:24px;overflow:hidden;background:#2B1055;color:#FFF8EA;box-shadow:0 18px 44px rgba(43,16,85,.35)}
+.overload-band.show{display:grid;grid-template-columns:minmax(0,420px) 1fr}
+.overload-band img{width:100%;height:100%;object-fit:cover;display:block}
+.overload-copy{padding:28px}
+.overload-kicker{color:#FFD400;font-weight:900;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
+.overload-copy h2{font-size:clamp(2rem,6vw,3.6rem);line-height:.95;margin:0 0 12px;text-transform:uppercase}
+.overload-copy h2 span{color:#FFD400}
+.overload-badges{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.overload-badges span{font-weight:900;padding:10px 14px;border-radius:999px;color:#1B1035}
+.overload-cta{display:inline-block;background:#FFD400;color:#1B1035;font-weight:900;font-size:1.1rem;padding:16px 24px;border-radius:999px;text-decoration:none}
+.overload-small{font-size:.78rem;line-height:1.5;opacity:.88;margin-top:16px}
+@media(max-width:720px){.overload-band.show{grid-template-columns:1fr}.overload-band img{max-height:62vh;object-position:top}.overload-copy{padding:22px}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -144,6 +158,17 @@
 <div class="links"><a href="#how">How it works</a><a href="#scan">Scan</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="programs.html?v=20261217-recomp4">Programs</a><a href="merch.html?v=20261217-beanie">Merch</a><a href="#trainers">Trainers</a><a href="about.html">About</a><a href="support.html">Support</a></div>
 </nav>
 <a class="recomp-ticker" href="recomp.html?v=20261217-recomp4" aria-label="Recomp: Lose Fat, Keep Building. $99. Coming soon."><span class="recomp-ticker-track">Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; Recomp &middot; Lose Fat, Keep Building &middot; <span class="tick-price">$99</span> &middot; Coming Soon &nbsp;&bull;&nbsp; </span></a>
+<section class="overload-band" id="monthly-overload" aria-label="Daily Total Monthly Overload, January challenge">
+<img src="monthly-overload.jpg" alt="People wearing The Daily Total merch under the words Daily Total Monthly Overload" loading="lazy">
+<div class="overload-copy">
+<p class="overload-kicker">January 2027 &middot; App coming soon</p>
+<h2>31 Days.<br><span>One Daily Total.</span></h2>
+<p><strong>Daily Total Monthly Overload</strong> is for every user. Log food, move daily, and weigh in weekly. No crash diet. No guilt. Finishers earn an in-app badge.</p>
+<div class="overload-badges"><span style="background:#FF7A1A">LOG IT</span><span style="background:#2EC4B6">MOVE IT</span><span style="background:#FF5D8F">WEIGH IN</span></div>
+<a class="overload-cta" href="mailto:thedailytotal.com@gmail.com?subject=Monthly%20Overload%20waitlist">Join the waitlist</a>
+<p class="overload-small">No purchase necessary. Jan 1-31, 2027. Finishers earn in-app badge. App coming soon; waitlist notified. Not medical advice. Rest days count.</p>
+</div>
+</section>
 <section class="reveal watch-section" style="text-align:center;margin:18px 0 6px">
 <div class="doc" style="text-align:center">
 <p><strong>Watch: How to use the app</strong></p>
@@ -559,6 +584,9 @@ requestAnimationFrame(tick);
 <button id="to-top" aria-label="Back to top" title="Back to top">↑</button>
 <script>
 (function(){var b=document.getElementById('to-top');function t(){b.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',t,{passive:true});t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})})();
+</script>
+<script>
+(function(){var n=new Date();var ymd=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();if(ymd>=20261225&&ymd<=20270101){document.getElementById('monthly-overload').classList.add('show')}})();
 </script>
 </body>
 </html>
